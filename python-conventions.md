@@ -15,7 +15,7 @@ This document establishes Python coding standards and conventions for object-ori
 - Maintainable provider interfaces.
 - Documentation compatible with MkDocs and mkdocstrings.
 
----
+
 
 ## 🏛️ Class Definition Example
 
@@ -394,7 +394,7 @@ class Chat( Gemini ):
 | 18 | Wrap lengthy expressions and signatures across continuation lines. | Multi-parameter API calls |
 | 19 | Include explicit parentheses in base-class declarations. | `class Fetcher( ):` |
 
----
+
 
 ## 🏷️ Naming Conventions
 
@@ -419,7 +419,7 @@ class Chat( Gemini ):
 | 15 | Use consistent names for common provider operations. | `fetch`, `request`, `create_schema` |
 | 16 | Use conventional aliases for common libraries. | `pd`, `np`, `dt`, `plt` |
 
----
+
 
 ## 🏗️ Class Architecture and Organization
 
@@ -457,7 +457,7 @@ class Chat( Gemini ):
 | 6 | Properties (`@property`) | Exposes supported values and derived information. |
 | 7 | Operational methods | Implements application and provider functionality. |
 
----
+
 
 ## 🔤 Type Annotations and Declarations
 
@@ -482,7 +482,7 @@ class Chat( Gemini ):
 | 15 | Use `None` when omission has distinct semantic meaning. | Inherit constructor configuration |
 | 16 | Do not use mutable collections as default parameter values. | Initialize collections within the method or constructor. |
 
----
+
 
 ## 📚 Documentation Conventions
 
@@ -647,7 +647,7 @@ except Exception as e:
 	raise exception
 ```
 
----
+
 
 ## 🏁 Summary
 
