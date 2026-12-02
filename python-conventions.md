@@ -3,7 +3,7 @@
 
 ## 📖 Overview
 
-This document establishes Python coding standards and conventions for object-oriented application development, external API integration, provider encapsulation, argument validation, documentation, and structured exception handling.
+- This document establishes Python coding standards and conventions for object-oriented application development, external API integration, provider encapsulation, argument validation, documentation, and structured exception handling.
 
 
 - Explicit object-oriented architecture.
@@ -19,7 +19,7 @@ This document establishes Python coding standards and conventions for object-ori
 
 ## 🏛️ Class Definition Example
 
-The following example demonstrates the preferred class architecture, inheritance model, data-member declarations, constructor initialization, properties, argument validation, and exception-handling conventions.
+- The following example demonstrates the preferred class architecture, inheritance model, data-member declarations, constructor initialization, properties, argument validation, and exception-handling conventions.
 
 ```python
 class Gemini( ):
@@ -338,10 +338,10 @@ class Chat( Gemini ):
 
 ## 📁 Source-File Organization
 
-> Source files shall maintain a consistent organizational structure that clearly identifies module responsibilities, dependencies, shared functionality, and class relationships.
+- Source files shall maintain a consistent organizational structure that clearly identifies module responsibilities, dependencies, shared functionality, and class relationships.
 
-- Begin each module with a comprehensive file header.
-- Include the assembly name, filename, author, creation date, and modification information.
+1 Begin each module with a comprehensive file header.
+2 Include the assembly name, filename, author, creation date, and modification information.
 - Include copyright, licensing, and author contact information.
 - Include a module-level summary describing its responsibilities.
 - Use `from __future__ import annotations` before other imports.
@@ -423,7 +423,7 @@ class Chat( Gemini ):
 
 ## 🏗️ Class Architecture and Organization
 
-> Classes shall employ object-oriented design principles that promote encapsulation, inheritance, predictable state management, and separation of responsibilities.
+- Classes shall employ object-oriented design principles that promote encapsulation, inheritance, predictable state management, and separation of responsibilities.
 
 ### 🧩 Architectural Conventions
 
@@ -461,7 +461,7 @@ class Chat( Gemini ):
 
 ## 🔤 Type Annotations and Declarations
 
-> Type annotations shall be used throughout the codebase to establish explicit method contracts, improve static analysis, and document supported input and output types.
+- Type annotations shall be used throughout the codebase to establish explicit method contracts, improve static analysis, and document supported input and output types.
 
 | No. | Convention | Example |
 | :---: | :--- | :--- |
@@ -486,7 +486,7 @@ class Chat( Gemini ):
 
 ## 📚 Documentation Conventions
 
-> All source-code documentation shall follow a consistent Google-style docstring format, extended to include an explicit `Purpose:` section and suitable for automated documentation generation using MkDocs and mkdocstrings.
+- All source-code documentation shall follow a consistent Google-style docstring format, extended to include an explicit `Purpose:` section and suitable for automated documentation generation using MkDocs and mkdocstrings.
 
 ### 📝 General Documentation Requirements
 
@@ -557,7 +557,7 @@ Raises:
 
 ## 🛡️ Argument Validation
 
-> Argument validation shall employ centralized guard clauses that prevent invalid values from entering provider operations, request construction, and subsequent processing workflows.
+- Argument validation shall employ centralized guard clauses that prevent invalid values from entering provider operations, request construction, and subsequent processing workflows.
 
 ### ✅ Validation Conventions
 
@@ -584,7 +584,7 @@ throw_if( 'model', model )
 self.model = model
 ```
 
-> The argument is validated before it is assigned to the corresponding instance member or used in an operational workflow.
+- The argument is validated before it is assigned to the corresponding instance member or used in an operational workflow.
 
 ### 📊 Validation Behavior
 
@@ -607,7 +607,7 @@ self.model = model
  
 ## 🚨 Exception-Handling Conventions
 
-> Exception handling shall employ a consistent, structured pattern that captures operational failures, identifies their origin, records relevant error information, and propagates failures to the calling application.
+- Exception handling shall employ a consistent, structured pattern that captures operational failures, identifies their origin, records relevant error information, and propagates failures to the calling application.
 
 ### ⚙️ General Exception-Handling Requirements
 
@@ -651,7 +651,7 @@ except Exception as e:
 
 ## 🏁 Summary
 
-> The preceding coding conventions establish a consistent Python development standard centered on explicit object-oriented architecture, comprehensive documentation, predictable method contracts, centralized validation, and structured exception handling.
+- The preceding coding conventions establish a consistent Python development standard centered on explicit object-oriented architecture, comprehensive documentation, predictable method contracts, centralized validation, and structured exception handling.
 
 | Category | Established Standard |
 | :--- | :--- |
