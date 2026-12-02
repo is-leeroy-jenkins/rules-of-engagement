@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/roe.png" alt="Rules of Engagement" width="450"/>
+<img src="assets/roe.png" alt="Rules of Engagement" width="1000"/>
 ---
 # 🛡️ Rules of Engagement
 
