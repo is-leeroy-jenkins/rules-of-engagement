@@ -996,7 +996,7 @@ Its guiding objectives are:
 
 ---
 
-<div align="center">
+<div align="left">
 
 ### 🛡️ Rules of Engagement
 
