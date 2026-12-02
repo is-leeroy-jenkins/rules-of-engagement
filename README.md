@@ -1,11 +1,12 @@
-
-<div align="center">
+###### roe
+<div align="left">
 
 <img src="assets/roe.png" alt="Rules of Engagement" width="1000"/>
----
-# 🛡️ Rules of Engagement
+___
 
-### Software Engineering Standards, Coding Conventions, and AI-Assisted Development Guidelines
+## 🛡️ Rules of Engagement
+
+#### Software Engineering Standards, Coding Conventions, and AI-Assisted Development Guidelines
 
 ![Python](https://img.shields.io/badge/Python-Coding_Standards-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-Coding_Standards-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
