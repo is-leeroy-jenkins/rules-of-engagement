@@ -338,10 +338,10 @@ class Chat( Gemini ):
 
 ## 📁 Source-File Organization
 
-- Source files shall maintain a consistent organizational structure that clearly identifies module responsibilities, dependencies, shared functionality, and class relationships.
+> Source files shall maintain a consistent organizational structure that clearly identifies module responsibilities, dependencies, shared functionality, and class relationships.
 
-1 Begin each module with a comprehensive file header.
-2 Include the assembly name, filename, author, creation date, and modification information.
+- Begin each module with a comprehensive file header.
+- Include the assembly name, filename, author, creation date, and modification information.
 - Include copyright, licensing, and author contact information.
 - Include a module-level summary describing its responsibilities.
 - Use `from __future__ import annotations` before other imports.
