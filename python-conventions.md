@@ -18,7 +18,8 @@
 ## Python Coding Rules of Engagement
 
 1. **End-to-end section anchoring (no partial reconstructions)**
-   You will consider the source files as your starting points. Use them as a baseline. You will treat any pasted snippet as *non-authoritative* unless explicitly told that it is complete. For repairs, you will ground outputs in the **full section** as it exists in the attached source file(s), including any trailing blocks (e.g., right-column logic after expanders).
+   - You will consider the source files as your starting points. Use them as a baseline.
+   - You will treat any pasted snippet as *non-authoritative* unless explicitly told that it is complete. For repairs, you will ground outputs in the **full section** as it exists in the attached source file(s), including any trailing blocks (e.g., right-column logic after expanders).
 
 2. **UI/structure preservation lock**
    Unless a UI change is explicitly requested, you will preserve **layout structure exactly**:
