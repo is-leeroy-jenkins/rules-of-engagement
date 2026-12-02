@@ -1,0 +1,86 @@
+
+root = true
+
+[*.cs]
+
+# Indentation
+indent_style = space
+indent_size = 4
+tab_width = 4
+
+# File formatting
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Allman braces
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+
+# Method declaration spacing
+csharp_space_between_method_declaration_name_and_open_parenthesis = false
+csharp_space_between_method_declaration_parameter_list_parentheses = true
+csharp_space_between_method_declaration_empty_parameter_list_parentheses = true
+
+# Method invocation spacing
+csharp_space_between_method_call_name_and_opening_parenthesis = false
+csharp_space_between_method_call_parameter_list_parentheses = true
+csharp_space_between_method_call_empty_parameter_list_parentheses = true
+
+# Control-flow spacing
+csharp_space_after_keywords_in_control_flow_statements = false
+csharp_space_between_parentheses = control_flow_statements, expressions, type_casts
+
+# Bracket spacing
+csharp_space_before_open_square_brackets = false
+csharp_space_between_empty_square_brackets = true
+csharp_space_between_square_brackets = true
+
+# Operator spacing
+csharp_space_around_binary_operators = before_and_after
+
+# Comma spacing
+csharp_space_after_comma = true
+csharp_space_before_comma = false
+
+# Inheritance declaration spacing
+csharp_space_after_colon_in_inheritance_clause = true
+csharp_space_before_colon_in_inheritance_clause = true
+
+# Block formatting
+csharp_preserve_single_line_blocks = false
+csharp_preserve_single_line_statements = false
+
+# Switch statement indentation
+csharp_indent_block_contents = true
+csharp_indent_braces = false
+csharp_indent_case_contents = true
+csharp_indent_case_contents_when_block = true
+csharp_indent_switch_labels = true
+
+# Namespace organization
+csharp_style_namespace_declarations = block_scoped
+csharp_using_directive_placement = inside_namespace
+
+# Explicit property and method bodies
+csharp_style_expression_bodied_methods = false
+csharp_style_expression_bodied_constructors = false
+csharp_style_expression_bodied_properties = false
+csharp_style_expression_bodied_accessors = false
+
+# Explicit braces
+csharp_prefer_braces = true:warning
+
+# Local variable declarations
+csharp_style_var_for_built_in_types = false
+csharp_style_var_when_type_is_apparent = true
+csharp_style_var_elsewhere = false
+
+# Accessibility
+dotnet_style_require_accessibility_modifiers = always:warning
+
+# Formatting inspection
+dotnet_diagnostic.IDE0055.severity = warning
