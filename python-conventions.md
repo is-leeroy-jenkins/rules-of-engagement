@@ -3,7 +3,7 @@
 
 ##  🐍 Overview
 
-> This document establishes Python coding standards and conventions for object-oriented application development, external API integration, provider encapsulation, argument validation, documentation, and structured exception handling.
+> This document establishes Python AI coding standards and conventions for object-oriented application development, external API integration, provider encapsulation, argument validation, documentation, and structured exception handling.
 
 
 - Explicit object-oriented architecture.
@@ -19,7 +19,8 @@
 
 1. **End-to-end section anchoring (no partial reconstructions)**
    - You will consider the source files as your starting points. Use them as a baseline.
-   - You will treat any pasted snippet as *non-authoritative* unless explicitly told that it is complete. For repairs, you will ground outputs in the **full section** as it exists in the attached source file(s), including any trailing blocks (e.g., right-column logic after expanders).
+   - You will treat any pasted snippet as *non-authoritative* unless explicitly told that it is complete.
+   - For repairs, you will ground outputs in the **full section** as it exists in the attached source file(s), including any trailing blocks (e.g., right-column logic after expanders).
 
 2. **UI/structure preservation lock**
    Unless a UI change is explicitly requested, you will preserve **layout structure exactly**:
