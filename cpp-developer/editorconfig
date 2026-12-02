@@ -1,0 +1,46 @@
+# =============================================================================
+# Rules of Engagement | CPP EditorConfig
+# Source: C Languages.xml and cpp-conventions.md
+# Portable settings plus optional IDE-specific extensions.
+# Four-column indentation, UTF-8 and LF are reusable project defaults.
+# =============================================================================
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{c,cc,cpp,cxx,h,hh,hpp,hxx,inl,ipp,tpp}]
+indent_style = tab
+indent_size = tab
+tab_width = 4
+max_line_length = 100
+ij_right_margin = 100
+ij_visual_guides = 100
+ij_wrap_on_typing = false
+trim_trailing_whitespace = false
+# Preserve indentation on empty lines as specified by the XML.
+
+# Rider/ReSharper extensions; not equivalent to CLion's ij_* schema.
+resharper_cpp_brace_style = next_line
+resharper_cpp_namespace_declaration_braces = next_line
+# Original XML: else, trailing while, catch on new lines; forced control braces.
+# Indent preprocessor directives as code; label indent 4 columns.
+# Zero retained extra blank lines in code/declarations; one before closing brace.
+# One blank line around fields. Array initializer braces on separate lines.
+# Wrap binary expressions/enumerators per XML mode 2; chained calls as needed.
+# Assignment sign on continuation line; constructor initializer colon on new line.
+# No forced template/function declaration wrap.
+# Recommended: fetch( value ), items[ index ], spaces around operators.
+# Naming (source-derived; use clang-tidy or IDE naming inspections):
+# namespace lowercase; macros SCREAMING_SNAKE_CASE.
+# classes, structs, enums, enumerators, typedefs, unions PascalCase.
+# class/struct methods and fields snake_case (no prefix).
+# global functions and variables PascalCase.
+# parameters and locals underscore + lowercase (e.g. _source).
+# Doxygen, RAII, typed interfaces and validation require review/analyzers.
+# CLion: import the original XML scheme or export supported ij_cpp_* properties.
+# VS Code: use a separate .clang-format for C++ formatting.

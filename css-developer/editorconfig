@@ -1,0 +1,35 @@
+# =============================================================================
+# Rules of Engagement | CSS EditorConfig
+# Source: C Languages.xml and css-conventions.md
+# Portable settings plus optional IDE-specific extensions.
+# Four-column indentation, UTF-8 and LF are reusable project defaults.
+# =============================================================================
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.css]
+indent_style = space
+indent_size = 4
+tab_width = 4
+max_line_length = 100
+ij_right_margin = 100
+ij_visual_guides = 100
+ij_wrap_on_typing = false
+
+# Only the global 100-column margin is source-derived for CSS.
+# Recommended JetBrains Rider/ReSharper brace setting:
+resharper_css_brace_style = next_line
+# Recommended: Allman rule braces; one declaration per line.
+# Space after colon and commas; no space before property colon.
+# Terminate every declaration with a semicolon.
+# Multiline selector lists: one selector per line.
+# Space within function arguments where valid: var( --panel-gap ).
+# Lowercase standard properties; preserve custom-property names.
+# Separate rule blocks logically and preserve cascade ordering.
+# Use Stylelint or a compatible formatter for remaining style rules.

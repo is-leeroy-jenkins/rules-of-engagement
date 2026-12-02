@@ -1,0 +1,37 @@
+# =============================================================================
+# Rules of Engagement | SQL EditorConfig
+# Source: C Languages.xml and sql-conventions.md
+# Portable settings plus optional IDE-specific extensions.
+# Four-column indentation, UTF-8 and LF are reusable project defaults.
+# =============================================================================
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{sql,psql}]
+indent_style = space
+indent_size = 4
+tab_width = 4
+max_line_length = 100
+ij_right_margin = 100
+ij_visual_guides = 100
+ij_wrap_on_typing = false
+
+# DB Navigator SQL/PSQL case settings (enabled in source XML):
+# Keywords, functions, parameters, data types: lowercase.
+# Database object identifiers: preserve existing case and quoting.
+# Do not change case-sensitive identifiers or parameter bindings.
+# Original DBN formatter is DISABLED. Stored preferences only:
+# STATEMENT_SPACING = one_line
+# CLAUSE_CHOP_DOWN = chop_down_if_statement_long
+# ITERATION_ELEMENTS_WRAPPING = chop_down_if_not_single
+# No DBN EditorConfig mapping is established by the source.
+# Use DB Navigator case settings or a dialect-aware SQL formatter separately.
+# Recommended: semicolon terminators where supported, trailing list commas
+# between items, four-space continuation indentation, spaced arguments.
+# Parameterization, transactions and naming require review or SQL linting.

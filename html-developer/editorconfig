@@ -1,0 +1,34 @@
+# =============================================================================
+# Rules of Engagement | HTML EditorConfig
+# Source: C Languages.xml and html-conventions.md
+# Portable settings plus optional IDE-specific extensions.
+# Four-column indentation, UTF-8 and LF are reusable project defaults.
+# =============================================================================
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.{html,htm}]
+indent_style = space
+indent_size = 4
+tab_width = 4
+max_line_length = 100
+ij_right_margin = 100
+ij_visual_guides = 100
+ij_wrap_on_typing = false
+
+# HTML soft margin 100 is explicitly configured in source XML.
+# The following are recommended JetBrains settings, not source-derived.
+ij_html_space_around_equality_in_attribute = false
+# Prefer lowercase HTML tag/attribute names and double-quoted values.
+# Wrap long attributes when useful; align matching opening/closing tags.
+# Use HTML void-element syntax, not mandatory XML-style self-closing tags.
+# Preserve meaningful whitespace in pre, textarea and inline content.
+# Semantic markup, accessibility and security require separate checks.
+# Whitespace can be significant in HTML, so avoid global trimming here.
+trim_trailing_whitespace = false
