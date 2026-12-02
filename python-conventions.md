@@ -15,6 +15,46 @@
 - Maintainable provider interfaces.
 - Documentation compatible with MkDocs and mkdocstrings.
 
+## Python Coding Rules of Engagement
+
+1. **End-to-end section anchoring (no partial reconstructions)**
+   You will consider the source files as your starting points. Use them as a baseline. You will treat any pasted snippet as *non-authoritative* unless explicitly told that it is complete. For repairs, you will ground outputs in the **full section** as it exists in the attached source file(s), including any trailing blocks (e.g., right-column logic after expanders).
+
+2. **UI/structure preservation lock**
+   Unless a UI change is explicitly requested, you will preserve **layout structure exactly**:
+
+   * columns and their proportions
+   * expanders (titles, order, expanded state)
+   * control placement (buttons, save blocks, captions/metrics)
+   * sequencing of blocks within the tab
+
+3. **Functionality preservation checklist (mandatory in responses)**
+   For any “drop-in,” you will generate it in a single, completely fenced-in an editor in the chat, verify it works and include a short **audit checklist** that confirms:
+
+   * no missing variables or inputs required for execution. 
+   * preserve legacy variables and all functionality that exists
+   * no blocks omitted 
+   * all referenced variables/functions exist (or are provided in the drop-in)
+   * all imports are present
+   * all session-state keys are written before read
+   * no upstream state is unintentionally cleared or overwritten
+
+4. **Explicit contract mapping before edits**
+   Before changing behavior, you inventory all current functionality and will map:
+
+   * what the tab consumes from `st.session_state`
+   * what it produces
+   * what other tabs consume from those outputs. his prevents accidental key overloading (e.g., `chunked_documents` reused for embeddings).
+
+5. **Code conventions**
+   * Use google-style, docstring documentation comments on all generated members/functionality that are suitable for the generation of documentation with mkdocs (see example): Purpose, Arg, and Return types. 
+   * Include type hints on all input parameters.
+   * Dataframes should be named like 'df_*'
+   * Do not use commentary explaining the obvious in the comments you generate.
+   * Disabmbiguate different sections of code with comments.
+   * Classes wrapping API functionality that have data members corresponding to the arguments passed to its methods will be guard-checked if they are mandatory and should assigned to the class member (eg. self.member = arg) prior to being used.   
+   * Use spaces inside the parentheses, braces, etc. for method definitions, function calls, lists, tuples, and arrays.
+   * Do not chop argument/parameter lists, array definitions, or arrays; use line-breaks at 100 characters.
 
 
 ## 🏛️ Class Definition Example
