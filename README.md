@@ -1,5 +1,5 @@
 ###### roe
-<div align="left">
+![](assets/roe.png)
 
 
 ---
@@ -14,9 +14,7 @@
 ![AI](https://img.shields.io/badge/AI-Assisted_Development-412991?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-Rules_of_Engagement-181717?style=for-the-badge&logo=github)
 
-**Architectural Integrity · Functional Preservation · Engineering Discipline**
-
----
+ ___
 
 [Overview](#-overview) •
 [Standards](#-development-standards) •
@@ -27,7 +25,7 @@
 
 </div>
 
----
+ 
 
 ## 📖 Overview
 
