@@ -1,0 +1,110 @@
+
+# =============================================================================
+# Assembly:        Rules of Engagement
+# Filename:        .style.yapf
+# Author:          Terry D. Eppler
+#
+# Purpose:
+#     Establishes project-specific Python formatting conventions
+#     for PyCharm, Visual Studio Code, and command-line formatting.
+# =============================================================================
+
+[style]
+
+based_on_style = pep8
+
+# Indentation
+use_tabs = true
+indent_width = 4
+continuation_indent_width = 4
+
+# Line length
+column_limit = 100
+
+# Internal delimiter spacing
+space_inside_brackets = true
+spaces_around_list_delimiters = true
+spaces_around_dict_delimiters = true
+spaces_around_tuple_delimiters = true
+
+# Operator spacing
+spaces_around_default_or_named_assign = false
+spaces_around_power_operator = true
+
+# Class and method separation
+blank_lines_around_top_level_definition = 2
+blank_line_before_nested_class_or_def = true
+
+# Multiline declarations
+dedent_closing_brackets = true
+split_before_named_assigns = false
+split_before_first_argument = false
+
+# Avoid unnecessary line splitting
+split_all_comma_separated_values = false
+split_arguments_when_comma_terminated = false
+join_multiple_lines = false
+```
+
+**Limitation:** YAPF offers considerably more control than Black or Ruff's formatter, but it may not reproduce every aspect of your style, particularly empty delimiter spacing such as `Logger( )`, annotated parameter defaults, and continuation-line formatting. This configuration has not been tested against your complete repositories.
+
+## 🖥️ 3. Create `.vscode/settings.json`
+
+This configuration establishes VS Code workspace-level preferences consistent with your Python standards.
+
+<CodeBlock language="json" editable={true}>
+{
+    "editor.detectIndentation": false,
+    "editor.insertSpaces": false,
+    "editor.tabSize": 4,
+    "editor.renderWhitespace": "boundary",
+    "editor.rulers": [
+        80,
+        100
+    ],
+    "editor.wordWrap": "off",
+
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+
+    "[python]": {
+        "editor.defaultFormatter": "eeyore.yapf",
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4,
+        "editor.formatOnSave": false,
+        "editor.formatOnPaste": false,
+        "editor.formatOnType": false,
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "never",
+            "source.fixAll": "never"
+        }
+    },
+
+    "[markdown]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4,
+        "files.trimTrailingWhitespace": false
+    },
+
+    "[json]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    },
+
+    "[yaml]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 2
+    },
+
+    "[toml]": {
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    },
+
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.diagnosticMode": "workspace"
+}
