@@ -1,9 +1,8 @@
 ###### roe
 <div align="left">
 
-<img src="assets/roe.png" alt="Rules of Engagement" width="1000"/>
-___
 
+---
 ## 🛡️ Rules of Engagement
 
 #### Software Engineering Standards, Coding Conventions, and AI-Assisted Development Guidelines
