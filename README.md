@@ -7,14 +7,6 @@
 
 #### Software Engineering Standards, Coding Conventions, and AI-Assisted Development Guidelines
 
-![Python](https://img.shields.io/badge/Python-Coding_Standards-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-Coding_Standards-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Architecture](https://img.shields.io/badge/Architecture-Object_Oriented-34495E?style=for-the-badge)
-![Documentation](https://img.shields.io/badge/Documentation-Engineering_Standards-007ACC?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-Assisted_Development-412991?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-Rules_of_Engagement-181717?style=for-the-badge&logo=github)
-
- ___
 
 [Overview](#-overview) •
 [Standards](#-development-standards) •
@@ -35,6 +27,14 @@ The repository establishes a common engineering baseline for traditional softwar
 
 Rather than relying exclusively on generic formatting recommendations, the standards emphasize explicit architectural decisions, predictable operational behavior, comprehensive documentation, functional preservation, and disciplined source-code modification.
 
+![Python](https://img.shields.io/badge/Python-Coding_Standards-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-Coding_Standards-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Architecture](https://img.shields.io/badge/Architecture-Object_Oriented-34495E?style=for-the-badge)
+![Documentation](https://img.shields.io/badge/Documentation-Engineering_Standards-007ACC?style=for-the-badge)
+![AI](https://img.shields.io/badge/AI-Assisted_Development-412991?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-Rules_of_Engagement-181717?style=for-the-badge&logo=github)
+
+ 
 The guidelines are particularly applicable to:
 
 - Object-oriented application development.
