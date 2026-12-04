@@ -1,12 +1,10 @@
 ###### roe
 ![](assets/roe.png)
 
-
 ---
 ## 🛡️ Rules of Engagement
 
 #### Software Engineering Standards, Coding Conventions, and AI-Assisted Development Guidelines
-
 
 [Overview](#-overview) •
 [Standards](#-development-standards) •
@@ -14,10 +12,6 @@
 [AI Development](#-ai-assisted-development) •
 [Getting Started](#-getting-started) •
 [Author](#-author)
-
-
-
- 
 
 ## 📖 Overview
 
