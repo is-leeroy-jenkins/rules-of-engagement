@@ -1,0 +1,1654 @@
+/*
+Palantir Foundry Slate — DoD Dark Theme
+---------------------------------------
+Structural baseline: original working Slate stylesheet.
+Namespace: dod-*
+Typeface: CrimsonPro
+Palette anchors: DoD Blue, Space Blue, Ocean Blue, Steel Blue, White, Gray,
+and restrained Gold accents.
+
+Apply classes through each widget's Additional Classes setting.
+*/
+
+@font-face
+{
+	font-family: "CrimsonPro";
+	src: url(
+	"/blobster/api/salt/ri.blobster.main.blob.fc5dc705-93b3-49d3-8d19-cb819e9c43ac"
+	) format("opentype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+:root
+{
+	/* Official DoD palette anchors */
+	--dod-blue: #355E93;
+	--dod-gray: #333333;
+	--dod-white: #FFFFFF;
+	--dod-black: #141414;
+	--dod-hazy-blue: #EBEFF5;
+	--dod-steel-blue: #AEBFD4;
+	--dod-cadet-blue: #728FB4;
+	--dod-ocean-blue: #254267;
+	--dod-space-blue: #15263B;
+	--dod-gold: #FFCC01;
+	
+	/* Dark application surfaces */
+	--dod-canvas: #0A111C;
+	--dod-surface-01: #101B2B;
+	--dod-surface-02: #15263B;
+	--dod-surface-03: #1D314A;
+	--dod-surface-hover: #294B70;
+	
+	/* Typography */
+	--dod-text-primary: #FFFFFF;
+	--dod-text-secondary: #D9E2EC;
+	--dod-text-muted: #AEBFD4;
+	--dod-text-disabled: #75879A;
+	
+	/* Borders and semantic states */
+	--dod-border: #45617F;
+	--dod-border-strong: #728FB4;
+	--dod-danger: #D64045;
+	--dod-warning: #F2A900;
+	--dod-success: #4FAE5A;
+	--dod-info: #5F8FC4;
+	
+	/* Spacing */
+	--dod-space-xs: 4px;
+	--dod-space-sm: 8px;
+	--dod-space-md: 12px;
+	--dod-space-lg: 16px;
+	--dod-space-xl: 24px;
+	
+	/* Shared values */
+	--dod-border-thin: 1px solid var(--dod-border);
+	--dod-border-blue: 3px solid var(--dod-blue);
+	--dod-border-gold: 3px solid var(--dod-gold);
+	--dod-border-canvas: 1px solid var(--dod-canvas);
+	--dod-font: "CrimsonPro", Arial, sans-serif;
+	--dod-font-bold: "CrimsonPro", Arial, sans-serif;
+}
+
+/* ==========================================================================
+2. APPLICATION CANVAS
+========================================================================== */
+div.canvas-body
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+/* ==========================================================================
+3. SHARED TYPOGRAPHY
+========================================================================== */
+.dod-header,
+.dod-panel,
+.dod-metric,
+.dod-text,
+.dod-section-heading,
+.dod-filter,
+.dod-input,
+.dod-button,
+.dod-button-secondary,
+.dod-button-danger,
+.dod-table,
+.dod-map,
+.dod-chart,
+.dod-tabs,
+.dod-callout,
+.dod-tag,
+.dod-progress,
+.dod-image,
+.dod-link,
+.dod-code,
+.dod-embed
+{
+	font-family: "CrimsonPro";
+}
+
+.dod-header h1,
+.dod-header h2,
+.dod-header h3,
+.dod-header h4,
+.dod-panel h1,
+.dod-panel h2,
+.dod-panel h3,
+.dod-panel h4,
+.dod-metric h1,
+.dod-metric h2,
+.dod-metric h3,
+.dod-metric h4,
+.dod-section-heading,
+.dod-button,
+.dod-button-secondary,
+.dod-button-danger
+{
+	font-family: "CrimsonPro";
+	letter-spacing: 0 !important;
+	text-align: left !important;
+}
+
+/* ==========================================================================
+4. HEADER
+Additional Class: dod-header
+========================================================================== */
+.dod-header
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border-left: 5px solid var(--dod-gold) !important;
+	border-bottom: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	padding: var(--dod-space-lg) var(--dod-space-xl) !important;
+}
+
+.dod-header h1,
+.dod-header h2,
+.dod-header h3,
+.dod-header h4,
+.dod-header strong
+{
+	color: var(--dod-text-primary) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 !important;
+	text-transform: uppercase !important;
+}
+
+.dod-header p,
+.dod-header span,
+.dod-header small
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-secondary) !important;
+	line-height: 1.35 !important;
+	margin: var(--dod-space-xs) 0 0 0 !important;
+}
+
+/* ==========================================================================
+5. GENERIC PANEL
+Additional Class: dod-panel
+========================================================================== */
+.dod-panel
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	padding: var(--dod-space-md) !important;
+}
+
+.dod-panel,
+.dod-panel p,
+.dod-panel span,
+.dod-panel div
+{
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-panel h1,
+.dod-panel h2,
+.dod-panel h3,
+.dod-panel h4,
+.dod-panel strong
+{
+	color: var(--dod-gold) !important;
+	font-weight: 750 !important;
+}
+
+/* ==========================================================================
+6. METRIC CARD
+Additional Class: dod-metric
+========================================================================== */
+.dod-metric
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	min-height: 88px !important;
+	padding: var(--dod-space-md) var(--dod-space-lg) !important;
+}
+
+.dod-metric h1,
+.dod-metric h2,
+.dod-metric h3,
+.dod-metric h4,
+.dod-metric strong
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-gold) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--dod-space-xs) 0 !important;
+}
+
+.dod-metric h5,
+.dod-metric h6
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-secondary) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--dod-space-xs) 0 !important;
+}
+
+.dod-metric p,
+.dod-metric span,
+.dod-metric div
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+	line-height: 1.25 !important;
+}
+
+/* ==========================================================================
+7. TEXT
+Additional Class: dod-text
+========================================================================== */
+.dod-text
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+	line-height: 1.45 !important;
+}
+
+.dod-text h1,
+.dod-text h2,
+.dod-text h3,
+.dod-text h4
+{
+	color: var(--dod-text-primary) !important;
+	font-weight: 750 !important;
+	margin: 0 0 var(--dod-space-sm) 0 !important;
+}
+
+.dod-text p,
+.dod-text li,
+.dod-text span
+{
+	color: var(--dod-text-secondary) !important;
+}
+
+.dod-text strong
+{
+	color: var(--dod-gold) !important;
+}
+
+/* ==========================================================================
+8. SECTION HEADING
+Additional Class: dod-section-heading
+========================================================================== */
+.dod-section-heading
+{
+	font-family: "CrimsonPro";
+	background-color: transparent !important;
+	border-bottom: 2px solid var(--dod-gold) !important;
+	color: var(--dod-text-primary) !important;
+	font-weight: 750 !important;
+	padding: 0 0 var(--dod-space-sm) 0 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+9. FILTERS AND SELECTORS
+Additional Class: dod-filter
+========================================================================== */
+.dod-filter
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-color: var(--dod-canvas);
+	border-top: 2px solid var(--dod-gold) !important;
+	border-left: 0px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-filter label,
+.dod-filter .label
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+	font-weight: 700 !important;
+}
+
+.dod-filter input,
+.dod-filter select,
+.dod-filter textarea,
+.dod-filter button,
+.dod-filter [role="combobox"],
+.dod-filter .bp3-input,
+.dod-filter .bp4-input,
+.dod-filter .bp5-input,
+.dod-filter .bp3-button,
+.dod-filter .bp4-button,
+.dod-filter .bp5-button,
+.dod-filter .bp3-popover-target,
+.dod-filter .bp4-popover-target,
+.dod-filter .bp5-popover-target
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	background-image: none !important;
+	border: 0px solid var(--dod-canvas) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.dod-filter .bp3-button-text,
+.dod-filter .bp4-button-text,
+.dod-filter .bp5-button-text,
+.dod-filter .bp3-icon,
+.dod-filter .bp4-icon,
+.dod-filter .bp5-icon
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+	fill: var(--dod-text-primary) !important;
+}
+
+.dod-filter input::placeholder,
+.dod-filter textarea::placeholder
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-muted) !important;
+	opacity: 1 !important;
+}
+
+.dod-filter input:focus,
+.dod-filter select:focus,
+.dod-filter textarea:focus,
+.dod-filter button:focus,
+.dod-filter [role="combobox"]:focus
+{
+	font-family: "CrimsonPro";
+	border-color: var(--dod-gold) !important;
+	box-shadow: 0 0 0 2px var(--dod-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+10. TEXT INPUTS
+Additional Class: dod-input
+========================================================================== */
+.dod-input input,
+.dod-input textarea,
+.dod-input .bp3-input,
+.dod-input .bp4-input,
+.dod-input .bp5-input
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: 0px solid var(--dod-canvas) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-input input:focus,
+.dod-input textarea:focus,
+.dod-input .bp3-input:focus,
+.dod-input .bp4-input:focus,
+.dod-input .bp5-input:focus
+{
+	border-color: var(--dod-gold) !important;
+	box-shadow: 0 0 0 2px var(--dod-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+11. PRIMARY BUTTON
+Additional Class: dod-button
+========================================================================== */
+.dod-button,
+.dod-button button,
+button.dod-button
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-blue) !important;
+	background-image: none !important;
+	border: 1px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.dod-button:hover,
+.dod-button button:hover,
+button.dod-button:hover
+{
+	background-color: var(--dod-text-secondary) !important;
+	border-color: var(--dod-text-primary) !important;
+	color: var(--dod-canvas) !important;
+}
+
+/* ==========================================================================
+12. SECONDARY BUTTON
+Additional Class: dod-button-secondary
+========================================================================== */
+.dod-button-secondary,
+.dod-button-secondary button,
+button.dod-button-secondary
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	background-image: none !important;
+	border: 1px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-gold) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.dod-button-secondary:hover,
+.dod-button-secondary button:hover,
+button.dod-button-secondary:hover
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	color: var(--dod-gold) !important;
+}
+
+/* ==========================================================================
+13. DESTRUCTIVE BUTTON
+Additional Class: dod-button-danger
+========================================================================== */
+.dod-button-danger,
+.dod-button-danger button,
+button.dod-button-danger
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-danger) !important;
+	background-image: none !important;
+	border: 1px solid var(--dod-danger) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+14. TABLE
+Additional Class: dod-table
+========================================================================== */
+.dod-table
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-table table
+{
+	font-family: "CrimsonPro";
+	border-collapse: collapse !important;
+	width: 100% !important;
+}
+
+.dod-table thead,
+.dod-table th
+{
+	background-color: var(--dod-surface-02) !important;
+	border-bottom: var(--dod-border-gold) !important;
+	color: var(--dod-text-primary) !important;
+	font-family: "CrimsonPro";
+	font-weight: 750 !important;
+	text-align: left !important;
+	text-transform: uppercase !important;
+}
+
+.dod-table td
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border-bottom: 1px solid var(--dod-text-muted) !important;
+	color: var(--dod-text-secondary) !important;
+}
+
+.dod-table tbody tr:nth-child(even) td
+{
+	background-color: var(--dod-surface-02) !important;
+}
+
+.dod-table tbody tr:hover td
+{
+	background-color: var(--dod-border) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+/* ==========================================================================
+15. MAP
+Additional Class: dod-map
+========================================================================== */
+.dod-map
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: 0px !important;
+	border-top: var(--dod-border-canvas) !important;
+	border-color: var(--dod-canvas);
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+16. CHART
+Additional Class: dod-chart
+========================================================================== */
+.dod-chart
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	padding: var(--dod-space-md) !important;
+}
+
+.dod-chart text
+{
+	fill: var(--dod-text-primary) !important;
+	font-family: "CrimsonPro";
+}
+
+.dod-chart line,
+.dod-chart path.domain
+{
+	stroke: var(--dod-border) !important;
+}
+
+/* ==========================================================================
+17. TABS
+Additional Class: dod-tabs
+========================================================================== */
+.dod-tabs
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-tabs .bp3-tab,
+.dod-tabs .bp4-tab,
+.dod-tabs .bp5-tab
+{
+	color: var(--dod-text-secondary) !important;
+	font-weight: 700 !important;
+}
+
+.dod-tabs .bp3-tab[aria-selected="true"],
+.dod-tabs .bp4-tab[aria-selected="true"],
+.dod-tabs .bp5-tab[aria-selected="true"]
+{
+	color: var(--dod-gold) !important;
+}
+
+.dod-tabs .bp3-tab-indicator-wrapper,
+.dod-tabs .bp4-tab-indicator-wrapper,
+.dod-tabs .bp5-tab-indicator-wrapper
+{
+	background-color: var(--dod-gold) !important;
+}
+
+/* ==========================================================================
+18. CHECKBOX, RADIO, AND SWITCH
+Additional Classes:
+
+* dod-checkbox
+* dod-radio
+* dod-switch
+  ========================================================================== */
+.dod-checkbox,
+.dod-radio,
+.dod-switch
+{
+	color: var(--dod-text-primary) !important;
+	font-family: "CrimsonPro";
+}
+
+.dod-checkbox input[type="checkbox"],
+.dod-radio input[type="radio"]
+{
+	font-family: "CrimsonPro";
+	accent-color: var(--dod-gold) !important;
+}
+
+.dod-checkbox .bp3-control-indicator,
+.dod-checkbox .bp4-control-indicator,
+.dod-checkbox .bp5-control-indicator,
+.dod-switch .bp3-control-indicator,
+.dod-switch .bp4-control-indicator,
+.dod-switch .bp5-control-indicator
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-text-muted) !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+}
+
+.dod-checkbox input:checked ~ .bp3-control-indicator,
+.dod-checkbox input:checked ~ .bp4-control-indicator,
+.dod-checkbox input:checked ~ .bp5-control-indicator,
+.dod-switch input:checked ~ .bp3-control-indicator,
+.dod-switch input:checked ~ .bp4-control-indicator,
+.dod-switch input:checked ~ .bp5-control-indicator
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-gold) !important;
+	border-color: var(--dod-gold) !important;
+}
+
+/* ==========================================================================
+19. SLIDER
+Additional Class: dod-slider
+========================================================================== */
+.dod-slider
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-slider .bp3-slider-track,
+.dod-slider .bp4-slider-track,
+.dod-slider .bp5-slider-track
+{
+	background-color: var(--dod-text-muted) !important;
+}
+
+.dod-slider .bp3-slider-progress,
+.dod-slider .bp4-slider-progress,
+.dod-slider .bp5-slider-progress,
+.dod-slider .bp3-slider-handle,
+.dod-slider .bp4-slider-handle,
+.dod-slider .bp5-slider-handle
+{
+	background-color: var(--dod-gold) !important;
+}
+
+.dod-slider .bp3-slider-handle,
+.dod-slider .bp4-slider-handle,
+.dod-slider .bp5-slider-handle
+{
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+/* ==========================================================================
+20. CALLOUTS
+Additional Classes:
+
+* dod-callout
+* dod-callout-success
+* dod-callout-warning
+* dod-callout-error
+  ========================================================================== */
+.dod-callout,
+.dod-callout-success,
+.dod-callout-warning,
+.dod-callout-error
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	padding: var(--dod-space-md) var(--dod-space-lg) !important;
+}
+
+.dod-callout
+{
+	font-family: "CrimsonPro";
+	border-left: 5px solid var(--dod-gold) !important;
+}
+
+.dod-callout-success
+{
+	border-left: 5px solid var(--dod-success) !important;
+}
+
+.dod-callout-warning
+{
+	border-left: 5px solid var(--dod-warning) !important;
+}
+
+.dod-callout-error
+{
+	border-left: 5px solid var(--dod-danger) !important;
+}
+
+/* ==========================================================================
+21. TAG / BADGE
+Additional Class: dod-tag
+========================================================================== */
+.dod-tag,
+.dod-tag .bp3-tag,
+.dod-tag .bp4-tag,
+.dod-tag .bp5-tag
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-canvas) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+22. PROGRESS BAR
+Additional Class: dod-progress
+========================================================================== */
+.dod-progress,
+.dod-progress .bp3-progress-bar,
+.dod-progress .bp4-progress-bar,
+.dod-progress .bp5-progress-bar
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-text-muted) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.dod-progress .bp3-progress-meter,
+.dod-progress .bp4-progress-meter,
+.dod-progress .bp5-progress-meter
+{
+	background-color: var(--dod-gold) !important;
+	border-radius: 0 !important;
+}
+
+/* ==========================================================================
+23. IMAGE
+Additional Class: dod-image
+========================================================================== */
+.dod-image
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+.dod-image img
+{
+	border-radius: 0 !important;
+	display: block !important;
+}
+
+/* ==========================================================================
+24. LINK
+Additional Class: dod-link
+========================================================================== */
+.dod-link,
+.dod-link a
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-gold) !important;
+	font-weight: 700 !important;
+	text-decoration: underline !important;
+}
+
+.dod-link:hover,
+.dod-link a:hover
+{
+	color: var(--dod-text-primary) !important;
+}
+
+/* ==========================================================================
+25. CODE
+Additional Class: dod-code
+========================================================================== */
+.dod-code,
+.dod-code pre,
+.dod-code code
+{
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	color: var(--dod-text-secondary) !important;
+	font-family: Consolas, "Courier New", monospace !important;
+}
+
+/* ==========================================================================
+26. EMBEDDED CONTENT
+Additional Class: dod-embed
+========================================================================== */
+.dod-embed
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+27. OVERLAYS: MENUS, POPOVERS, TOOLTIPS
+These are unscoped because Slate may render overlays outside the widget.
+========================================================================== */
+.bp3-popover-content,
+.bp4-popover-content,
+.bp5-popover-content,
+.bp3-menu,
+.bp4-menu,
+.bp5-menu,
+.bp3-tooltip,
+.bp4-tooltip,
+.bp5-tooltip
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.bp3-menu-item,
+.bp4-menu-item,
+.bp5-menu-item
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+}
+
+.bp3-menu-item:hover,
+.bp4-menu-item:hover,
+.bp5-menu-item:hover,
+.bp3-menu-item.bp3-active,
+.bp4-menu-item.bp4-active,
+.bp5-menu-item.bp5-active
+{
+	background-color: var(--dod-gold) !important;
+	color: var(--dod-canvas) !important;
+}
+
+/* ==========================================================================
+28. DATE PICKER POPUP
+========================================================================== */
+.bp3-datepicker,
+.bp4-datepicker,
+.bp5-datepicker
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-color: var(--dod-canvas);
+	border-radius: 0 !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.bp3-datepicker *,
+.bp4-datepicker *,
+.bp5-datepicker *
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.bp3-datepicker-day-wrapper:hover,
+.bp4-datepicker-day-wrapper:hover,
+.bp5-datepicker-day-wrapper:hover
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-border) !important;
+}
+
+.bp3-datepicker-day-wrapper.bp3-selected,
+.bp4-datepicker-day-wrapper.bp4-selected,
+.bp5-datepicker-day-wrapper.bp5-selected
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-gold) !important;
+	color: var(--dod-canvas) !important;
+}
+
+/* ==========================================================================
+29. FOCUS STATES
+========================================================================== */
+.dod-button:focus,
+.dod-button-secondary:focus,
+.dod-button-danger:focus,
+.dod-filter:focus-within,
+.dod-input:focus-within,
+.dod-checkbox:focus-within,
+.dod-radio:focus-within,
+.dod-switch:focus-within
+{
+	font-family: "CrimsonPro";
+	outline: 2px solid var(--dod-gold) !important;
+	outline-offset: 2px !important;
+}
+
+/* ==========================================================================
+30. DISABLED STATES
+========================================================================== */
+.dod-button:disabled,
+.dod-button-secondary:disabled,
+.dod-button-danger:disabled,
+.dod-filter input:disabled,
+.dod-filter button:disabled,
+.dod-input input:disabled,
+.dod-input textarea:disabled,
+.bp3-disabled,
+.bp4-disabled,
+.bp5-disabled
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-text-secondary) !important;
+	border-color: var(--dod-border) !important;
+	color: var(--dod-text-muted) !important;
+	cursor: not-allowed !important;
+	opacity: 1 !important;
+}
+
+/* ==========================================================================
+32. CONTAINER WIDGETS
+Documented Slate container widgets:
+Basic, Dialog, Flex, Repeating, Split horizontally, Split vertically, Tabbed
+========================================================================== */
+
+.dod-container,
+.dod-dialog,
+.dod-flex,
+.dod-repeating,
+.dod-split-horizontal,
+.dod-split-vertical,
+.dod-tabbed
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	background-image: none !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	overflow: hidden !important;
+	padding: var(--dod-space-md) !important;
+}
+
+.dod-container,
+.dod-container div,
+.dod-container section,
+.dod-container article,
+.dod-container p,
+.dod-container span,
+.dod-container label,
+.dod-container li
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-container h1,
+.dod-container h2,
+.dod-container h3,
+.dod-container h4,
+.dod-container h5,
+.dod-container h6
+{
+	color: var(--dod-gold) !important;
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	font-weight: 750 !important;
+	line-height: 1.15 !important;
+	margin-top: 0 !important;
+	text-align: left !important;
+}
+
+.dod-container-header
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-left: 5px solid var(--dod-gold) !important;
+	border-top: var(--dod-border-thin) !important;
+	padding: var(--dod-space-lg) var(--dod-space-xl) !important;
+}
+
+.dod-container-metric
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	min-height: 88px !important;
+	padding: var(--dod-space-md) var(--dod-space-lg) !important;
+}
+
+.dod-container-filter
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-01) !important;
+	border-left: 4px solid var(--dod-gold) !important;
+	border-top: var(--dod-border-thin) !important;
+}
+
+.dod-container-map
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	padding: 0 !important;
+}
+
+.dod-container-table
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	padding: 0 !important;
+}
+
+.dod-container-muted
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border-top-color: var(--dod-border) !important;
+}
+
+.dod-container-flex
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-canvas) !important;
+}
+
+.dod-container-alert
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-01) !important;
+	border-left: 5px solid var(--dod-warning) !important;
+	border-top: var(--dod-border-thin) !important;
+}
+
+.dod-container-success
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-01) !important;
+	border-left: 5px solid var(--dod-success) !important;
+	border-top: var(--dod-border-thin) !important;
+}
+
+.dod-dialog
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: 1px solid var(--dod-gold) !important;
+	padding: var(--dod-space-lg) !important;
+}
+
+.dod-dialog .bp3-dialog-header,
+.dod-dialog .bp4-dialog-header,
+.dod-dialog .bp5-dialog-header
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border-bottom: 2px solid var(--dod-gold) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-flex,
+.dod-split-horizontal,
+.dod-split-vertical
+{
+	font-family: "CrimsonPro";
+	gap: var(--dod-space-md) !important;
+}
+
+.dod-repeating > *
+{
+	font-family: "CrimsonPro";
+	border-bottom: 1px solid var(--dod-text-muted) !important;
+}
+
+.dod-repeating > *:last-child
+{
+	font-family: "CrimsonPro";
+	border-bottom: 0 !important;
+}
+
+.dod-tabbed .bp3-tab-list,
+.dod-tabbed .bp4-tab-list,
+.dod-tabbed .bp5-tab-list
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border-bottom: 1px solid var(--dod-border) !important;
+}
+
+
+/* ==========================================================================
+33. COMPLETE CONTROL WIDGET COVERAGE
+Documented Slate controls:
+Button, Checkbox, Dropdown, Input box, Multiselect box, Radio button,
+Segmented control, Slider, Textarea, Toggle
+========================================================================== */
+
+.dod-dropdown,
+.dod-multiselect,
+.dod-textarea,
+.dod-segmented,
+.dod-toggle
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-dropdown,
+.dod-multiselect
+{
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-left: 4px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.dod-dropdown input,
+.dod-dropdown button,
+.dod-dropdown [role="combobox"],
+.dod-multiselect input,
+.dod-multiselect button,
+.dod-multiselect [role="combobox"],
+.dod-textarea textarea
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-text-primary) !important;
+	background-image: none !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-multiselect .bp3-tag,
+.dod-multiselect .bp4-tag,
+.dod-multiselect .bp5-tag
+{
+	background-color: var(--dod-gold) !important;
+	border-radius: 0 !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-segmented button,
+.dod-segmented .bp3-button,
+.dod-segmented .bp4-button,
+.dod-segmented .bp5-button
+{
+	background-color: var(--dod-canvas) !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+	color: var(--dod-text-secondary) !important;
+}
+
+.dod-segmented button[aria-pressed="true"],
+.dod-segmented .bp3-active,
+.dod-segmented .bp4-active,
+.dod-segmented .bp5-active
+{
+	background-color: var(--dod-gold) !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-toggle .bp3-control-indicator,
+.dod-toggle .bp4-control-indicator,
+.dod-toggle .bp5-control-indicator
+{
+	background-color: var(--dod-text-muted) !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+}
+
+.dod-toggle input:checked ~ .bp3-control-indicator,
+.dod-toggle input:checked ~ .bp4-control-indicator,
+.dod-toggle input:checked ~ .bp5-control-indicator
+{
+	background-color: var(--dod-gold) !important;
+	border-color: var(--dod-gold) !important;
+}
+
+
+/* ==========================================================================
+34. COMPLETE TEXT WIDGET COVERAGE
+Documented Slate text widgets:
+Card, Clickable, HTML, Image, Link, List, Text
+========================================================================== */
+
+.dod-html,
+.dod-clickable,
+.dod-card,
+.dod-list
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-card sl-text .cards .card,
+.dod-card .cards .card,
+.dod-list sl-text .lists .list,
+.dod-list .lists .list,
+.dod-list .lists .lists
+{
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-left: 4px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	margin-bottom: var(--dod-space-sm) !important;
+	padding: var(--dod-space-md) !important;
+}
+
+.dod-card sl-text .cards .card:hover,
+.dod-card .cards .card:hover,
+.dod-list sl-text .lists .list:hover,
+.dod-list .lists .list:hover,
+.dod-list .lists .lists:hover
+{
+	background-color: var(--dod-border) !important;
+}
+
+.dod-card sl-text .cards .card.selected,
+.dod-card .cards .card.selected,
+.dod-list sl-text .lists .list.selected,
+.dod-list .lists .list.selected,
+.dod-list .lists .lists.selected
+{
+	background-color: var(--dod-gold) !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-clickable
+{
+	font-family: "CrimsonPro";
+	cursor: pointer !important;
+	transition: background-color 120ms ease-in-out,
+	border-color 120ms ease-in-out !important;
+}
+
+.dod-clickable:hover
+{
+	background-color: var(--dod-border) !important;
+	border-color: var(--dod-gold) !important;
+}
+
+
+/* ==========================================================================
+35. COMPLETE VISUALIZATION WIDGET COVERAGE
+Documented Slate visualizations:
+Graph, Image gallery, Map, Table, Toast, Tree
+========================================================================== */
+
+.dod-graph,
+.dod-gallery,
+.dod-toast,
+.dod-tree
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	overflow: hidden !important;
+}
+
+.dod-graph text,
+.dod-tree text
+{
+	font-family: "CrimsonPro";
+	fill: var(--dod-text-primary) !important;
+}
+
+.dod-graph circle,
+.dod-graph .node
+{
+	fill: var(--dod-surface-02) !important;
+	stroke: var(--dod-gold) !important;
+}
+
+.dod-graph .edge,
+.dod-graph path
+{
+	stroke: var(--dod-border-strong) !important;
+}
+
+.dod-gallery img
+{
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+}
+
+.dod-tree .bp3-tree-node-content,
+.dod-tree .bp4-tree-node-content,
+.dod-tree .bp5-tree-node-content
+{
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-tree .bp3-tree-node-content:hover,
+.dod-tree .bp4-tree-node-content:hover,
+.dod-tree .bp5-tree-node-content:hover
+{
+	background-color: var(--dod-border) !important;
+}
+
+.dod-toast,
+.bp3-toast.dod-toast,
+.bp4-toast.dod-toast,
+.bp5-toast.dod-toast
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: 1px solid var(--dod-gold) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+
+/* ==========================================================================
+36. COMPLETE TIME WIDGET COVERAGE
+Documented Slate time widgets:
+Calendar, Date picker, Date range picker, Timeline
+========================================================================== */
+
+.dod-calendar,
+.dod-date-picker,
+.dod-date-range,
+.dod-timeline
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-date-picker input,
+.dod-date-picker button,
+.dod-date-range input,
+.dod-date-range button
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-calendar th,
+.dod-calendar .calendar-header
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.dod-calendar td,
+.dod-calendar .calendar-day
+{
+	font-family: "CrimsonPro";
+	border-color: var(--dod-text-muted) !important;
+	color: var(--dod-text-secondary) !important;
+}
+
+.dod-calendar .selected,
+.dod-calendar [aria-selected="true"]
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-gold) !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-timeline .timeline-line,
+.dod-timeline line
+{
+	stroke: var(--dod-border) !important;
+}
+
+.dod-timeline .timeline-event,
+.dod-timeline circle
+{
+	fill: var(--dod-gold) !important;
+	stroke: var(--dod-canvas) !important;
+}
+
+
+/* ==========================================================================
+37. COMPLETE PLATFORM WIDGET COVERAGE
+Documented Slate platform widgets:
+Object Card, Resource Selector, Time Series, Action
+
+Resource Selector has no persistent visual element and therefore has no
+page-surface class. Its dialog inherits the global overlay rules.
+========================================================================== */
+
+.dod-object-card,
+.dod-time-series,
+.dod-action
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	padding: var(--dod-space-md) !important;
+}
+
+.dod-object-card h1,
+.dod-object-card h2,
+.dod-object-card h3,
+.dod-object-card h4,
+.dod-action h1,
+.dod-action h2,
+.dod-action h3,
+.dod-action h4
+{
+	color: var(--dod-gold) !important;
+	font-family: var(--dod-font-bold) !important;
+}
+
+.dod-time-series text
+{
+	font-family: "CrimsonPro";
+	fill: var(--dod-text-primary) !important;
+}
+
+.dod-time-series line,
+.dod-time-series path.domain
+{
+	stroke: var(--dod-border) !important;
+}
+
+.dod-action input,
+.dod-action select,
+.dod-action textarea
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-text-primary) !important;
+	border: 1px solid var(--dod-border) !important;
+	border-radius: 0 !important;
+	color: var(--dod-canvas) !important;
+}
+
+.dod-action button,
+.dod-action .bp3-button,
+.dod-action .bp4-button,
+.dod-action .bp5-button
+{
+	background-color: var(--dod-gold) !important;
+	border: 2px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	color: var(--dod-canvas) !important;
+	font-family: var(--dod-font-bold) !important;
+}
+
+
+/* ==========================================================================
+38. COMPLETE ADVANCED WIDGET COVERAGE
+Documented Slate advanced widgets:
+Code Sandbox, File Import, Iframe
+
+Code Sandbox and Iframe internal documents require their own internal CSS.
+These rules style only the outer Slate widget frame.
+========================================================================== */
+
+.dod-code-sandbox,
+.dod-file-import,
+.dod-iframe
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: var(--dod-border-thin) !important;
+	border-top: var(--dod-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+	overflow: hidden !important;
+}
+
+.dod-file-import input[type="file"]
+{
+	font-family: "CrimsonPro";
+	color: var(--dod-text-secondary) !important;
+}
+
+.dod-file-import input[type="file"]::file-selector-button
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-gold) !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	color: var(--dod-canvas) !important;
+	padding: var(--dod-space-sm) var(--dod-space-md) !important;
+}
+
+.dod-iframe iframe,
+.dod-code-sandbox iframe
+{
+	border: 0 !important;
+	display: block !important;
+	height: 100% !important;
+	width: 100% !important;
+}
+
+
+/* ==========================================================================
+39. GLOBAL OVERLAY COMPLETION
+Dialogs, toasts, and other overlays rendered outside widget wrappers
+========================================================================== */
+
+.bp3-dialog,
+.bp4-dialog,
+.bp5-dialog
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-canvas) !important;
+	border: 1px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+.bp3-toast,
+.bp4-toast,
+.bp5-toast
+{
+	font-family: "CrimsonPro";
+	background-color: var(--dod-surface-02) !important;
+	border: 1px solid var(--dod-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--dod-text-primary) !important;
+}
+
+
+/* ==========================================================================
+40. EXTENDED FOCUS STATES
+========================================================================== */
+
+.dod-dropdown:focus-within,
+.dod-multiselect:focus-within,
+.dod-textarea:focus-within,
+.dod-segmented:focus-within,
+.dod-toggle:focus-within,
+.dod-container:focus-within,
+.dod-date-picker:focus-within,
+.dod-date-range:focus-within,
+.dod-file-import:focus-within
+{
+	font-family: "CrimsonPro";
+	outline: 2px solid var(--dod-gold) !important;
+	outline-offset: 2px !important;
+}
+
+
+/* ==========================================================================
+41. REDUCED MOTION
+========================================================================== */
+
+@media (prefers-reduced-motion: reduce)
+{
+	.dod-button,
+	.dod-button-secondary,
+	.dod-button-danger,
+	.dod-clickable
+	{
+		transition: none !important;
+	}
+}
+
+
+.uap-marker
+{
+	border: 2px solid var(--dod-space-blue) !important;
+	box-shadow: 0 0 0 1px rgba( 255, 255, 255, 0.20 ),
+	0 2px 6px rgba( 0, 0, 0, 0.65 ) !important;
+}
+
+sl-app-container
+{
+	background-image:
+			linear-gradient(
+					rgba( 10, 17, 28, 0.58 ),
+					rgba( 10, 17, 28, 0.84 )
+			),
+			url( "/leeroy-6e6300/armory/assets/images/uap/background.png" );
+	
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+}

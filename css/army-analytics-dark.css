@@ -1,0 +1,933 @@
+/* ==========================================================================
+U.S. ARMY DARK THEME FOR PALANTIR SLATE
+=======================================
+
+Apply the classes in this stylesheet through each widget's
+Additional Classes field.
+
+Core classes:
+
+* army-header
+* army-panel
+* army-metric
+* army-text
+* army-section-heading
+* army-filter
+* army-input
+* army-button
+* army-button-secondary
+* army-button-danger
+* army-table
+* army-map
+* army-chart
+* army-tabs
+* army-callout
+* army-tag
+* army-progress
+* army-image
+* army-link
+* army-code
+* army-embed
+
+========================================================================== */
+/* ==========================================================================
+
+1. DESIGN TOKENS
+2. Font RID=ri.blobster.main.blob.a292f772-1ab9-4cff-9400-0ecc474e875d
+   ========================================================================== */
+@font-face
+{
+	font-family: "GI";
+	src: url(
+	"https://developer.palantir.com/blobster/api/salt/ri.blobster.main.blob.a292f772-1ab9-4cff-9400-0ecc474e875d"
+	) format("opentype");
+	font-style: normal;
+	font-weight: 400;
+}
+
+:root
+{
+	--army-black: #221f20;
+	--army-gold: #ffcc01;
+	--army-green: #2f372f;
+	--army-white: #ffffff;
+	--army-field-01: #727365;
+	--army-field-02: #bfb8a6;
+	--army-gray-01: #565557;
+	--army-gray-02: #d5d5d7;
+	--army-tan: #f1e4c7;
+	--army-highlight-red: #cf0000;
+	--army-highlight-orange: #f16521;
+	--army-highlight-green: #2daa27;
+	--army-space-xs: 4px;
+	--army-space-sm: 8px;
+	--army-space-md: 12px;
+	--army-space-lg: 16px;
+	--army-space-xl: 24px;
+	--army-border-thin: 1px solid var(--army-field-01);
+	--army-border-gold: 3px solid var(--army-gold);
+	--army-font: "G.I.", Arial, sans-serif;
+	--army-font-bold: "G.I.-700", Arial, sans-serif;
+}
+
+/* ==========================================================================
+2. APPLICATION CANVAS
+========================================================================== */
+div.canvas-body
+{
+	background-color: var(--army-black) !important;
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+3. SHARED TYPOGRAPHY
+========================================================================== */
+.army-header,
+.army-panel,
+.army-metric,
+.army-text,
+.army-section-heading,
+.army-filter,
+.army-input,
+.army-button,
+.army-button-secondary,
+.army-button-danger,
+.army-table,
+.army-map,
+.army-chart,
+.army-tabs,
+.army-callout,
+.army-tag,
+.army-progress,
+.army-image,
+.army-link,
+.army-code,
+.army-embed
+{
+	font-family: var(--army-font) !important;
+}
+
+.army-header h1,
+.army-header h2,
+.army-header h3,
+.army-header h4,
+.army-panel h1,
+.army-panel h2,
+.army-panel h3,
+.army-panel h4,
+.army-metric h1,
+.army-metric h2,
+.army-metric h3,
+.army-metric h4,
+.army-section-heading,
+.army-button,
+.army-button-secondary,
+.army-button-danger
+{
+	font-family: var(--army-font-bold) !important;
+	letter-spacing: 0 !important;
+	text-align: left !important;
+}
+
+/* ==========================================================================
+4. HEADER
+Additional Class: army-header
+========================================================================== */
+.army-header
+{
+	font-family: var(--army-font-bold) !important;
+	background-color: var(--army-black) !important;
+	border-left: 5px solid var(--army-gold) !important;
+	border-bottom: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-lg) var(--army-space-xl) !important;
+}
+
+.army-header h1,
+.army-header h2,
+.army-header h3,
+.army-header h4,
+.army-header strong
+{
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 !important;
+	text-transform: uppercase !important;
+}
+
+.army-header p,
+.army-header span,
+.army-header small
+{
+	color: var(--army-gray-02) !important;
+	line-height: 1.35 !important;
+	margin: var(--army-space-xs) 0 0 0 !important;
+}
+
+/* ==========================================================================
+5. GENERIC PANEL
+Additional Class: army-panel
+========================================================================== */
+.army-panel
+{
+	font-family: var(--army-font) !important;
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-panel,
+.army-panel p,
+.army-panel span,
+.army-panel div
+{
+	color: var(--army-white) !important;
+}
+
+.army-panel h1,
+.army-panel h2,
+.army-panel h3,
+.army-panel h4,
+.army-panel strong
+{
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+}
+
+/* ==========================================================================
+6. METRIC CARD
+Additional Class: army-metric
+========================================================================== */
+.army-metric
+{
+	font-family: var(--army-font) !important;
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	min-height: 88px !important;
+	padding: var(--army-space-md) var(--army-space-lg) !important;
+}
+
+.army-metric h1,
+.army-metric h2,
+.army-metric h3,
+.army-metric h4,
+.army-metric strong
+{
+	font-family: var(--army-font-bold) !important;
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--army-space-xs) 0 !important;
+}
+
+.army-metric h5
+{
+	color: var(--army-highlight-green) !important;
+	font-family: var(--army-font-bold) !important;
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--army-space-xs) 0 !important;
+}
+
+.army-metric p,
+.army-metric span,
+.army-metric div
+{
+	font-family: var(--army-font) !important;
+	color: var(--army-white) !important;
+	line-height: 1.25 !important;
+}
+
+/* ==========================================================================
+7. TEXT
+Additional Class: army-text
+========================================================================== */
+.army-text
+{
+	font-family: var(--army-font) !important;
+	color: var(--army-white) !important;
+	line-height: 1.45 !important;
+}
+
+.army-text h1,
+.army-text h2,
+.army-text h3,
+.army-text h4
+{
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	margin: 0 0 var(--army-space-sm) 0 !important;
+}
+
+.army-text p,
+.army-text li,
+.army-text span
+{
+	color: var(--army-gray-02) !important;
+}
+
+.army-text strong
+{
+	color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+8. SECTION HEADING
+Additional Class: army-section-heading
+========================================================================== */
+.army-section-heading
+{
+	background-color: transparent !important;
+	border-bottom: 2px solid var(--army-gold) !important;
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	padding: 0 0 var(--army-space-sm) 0 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+9. FILTERS AND SELECTORS
+Additional Class: army-filter
+========================================================================== */
+.army-filter
+{
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-left: 4px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-filter label,
+.army-filter .label
+{
+	color: var(--army-white) !important;
+	font-weight: 700 !important;
+}
+
+.army-filter input,
+.army-filter select,
+.army-filter textarea,
+.army-filter button,
+.army-filter [role="combobox"],
+.army-filter .bp3-input,
+.army-filter .bp4-input,
+.army-filter .bp5-input,
+.army-filter .bp3-button,
+.army-filter .bp4-button,
+.army-filter .bp5-button,
+.army-filter .bp3-popover-target,
+.army-filter .bp4-popover-target,
+.army-filter .bp5-popover-target
+{
+	background-color: var(--army-white) !important;
+	background-image: none !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-family: var(--army-font) !important;
+}
+
+.army-filter .bp3-button-text,
+.army-filter .bp4-button-text,
+.army-filter .bp5-button-text,
+.army-filter .bp3-icon,
+.army-filter .bp4-icon,
+.army-filter .bp5-icon
+{
+	color: var(--army-black) !important;
+	fill: var(--army-black) !important;
+}
+
+.army-filter input::placeholder,
+.army-filter textarea::placeholder
+{
+	color: var(--army-gray-01) !important;
+	opacity: 1 !important;
+}
+
+.army-filter input:focus,
+.army-filter select:focus,
+.army-filter textarea:focus,
+.army-filter button:focus,
+.army-filter [role="combobox"]:focus
+{
+	border-color: var(--army-gold) !important;
+	box-shadow: 0 0 0 2px var(--army-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+10. TEXT INPUTS
+Additional Class: army-input
+========================================================================== */
+.army-input input,
+.army-input textarea,
+.army-input .bp3-input,
+.army-input .bp4-input,
+.army-input .bp5-input
+{
+	background-color: var(--army-white) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-family: var(--army-font) !important;
+}
+
+.army-input input:focus,
+.army-input textarea:focus,
+.army-input .bp3-input:focus,
+.army-input .bp4-input:focus,
+.army-input .bp5-input:focus
+{
+	border-color: var(--army-gold) !important;
+	box-shadow: 0 0 0 2px var(--army-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+11. PRIMARY BUTTON
+Additional Class: army-button
+========================================================================== */
+.army-button,
+.army-button button,
+button.army-button
+{
+	background-color: var(--army-gold) !important;
+	background-image: none !important;
+	border: 2px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.army-button:hover,
+.army-button button:hover,
+button.army-button:hover
+{
+	background-color: var(--army-white) !important;
+	border-color: var(--army-white) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+12. SECONDARY BUTTON
+Additional Class: army-button-secondary
+========================================================================== */
+.army-button-secondary,
+.army-button-secondary button,
+button.army-button-secondary
+{
+	background-color: var(--army-black) !important;
+	background-image: none !important;
+	border: 2px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.army-button-secondary:hover,
+.army-button-secondary button:hover,
+button.army-button-secondary:hover
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+13. DESTRUCTIVE BUTTON
+Additional Class: army-button-danger
+========================================================================== */
+.army-button-danger,
+.army-button-danger button,
+button.army-button-danger
+{
+	background-color: var(--army-highlight-red) !important;
+	background-image: none !important;
+	border: 2px solid var(--army-highlight-red) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+14. TABLE
+Additional Class: army-table
+========================================================================== */
+.army-table
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-table table
+{
+	border-collapse: collapse !important;
+	width: 100% !important;
+}
+
+.army-table thead,
+.army-table th
+{
+	background-color: var(--army-green) !important;
+	border-bottom: var(--army-border-gold) !important;
+	color: var(--army-white) !important;
+	font-family: var(--army-font-bold) !important;
+	font-weight: 750 !important;
+	text-align: left !important;
+	text-transform: uppercase !important;
+}
+
+.army-table td
+{
+	background-color: var(--army-black) !important;
+	border-bottom: 1px solid var(--army-gray-01) !important;
+	color: var(--army-gray-02) !important;
+}
+
+.army-table tbody tr:nth-child(even) td
+{
+	background-color: var(--army-green) !important;
+}
+
+.army-table tbody tr:hover td
+{
+	background-color: var(--army-field-01) !important;
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+15. MAP
+Additional Class: army-map
+========================================================================== */
+.army-map
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+16. CHART
+Additional Class: army-chart
+========================================================================== */
+.army-chart
+{
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-chart text
+{
+	fill: var(--army-white) !important;
+	font-family: var(--army-font) !important;
+}
+
+.army-chart line,
+.army-chart path.domain
+{
+	stroke: var(--army-field-01) !important;
+}
+
+/* ==========================================================================
+17. TABS
+Additional Class: army-tabs
+========================================================================== */
+.army-tabs
+{
+	background-color: var(--army-black) !important;
+	color: var(--army-white) !important;
+}
+
+.army-tabs .bp3-tab,
+.army-tabs .bp4-tab,
+.army-tabs .bp5-tab
+{
+	color: var(--army-gray-02) !important;
+	font-weight: 700 !important;
+}
+
+.army-tabs .bp3-tab[aria-selected="true"],
+.army-tabs .bp4-tab[aria-selected="true"],
+.army-tabs .bp5-tab[aria-selected="true"]
+{
+	color: var(--army-gold) !important;
+}
+
+.army-tabs .bp3-tab-indicator-wrapper,
+.army-tabs .bp4-tab-indicator-wrapper,
+.army-tabs .bp5-tab-indicator-wrapper
+{
+	background-color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+18. CHECKBOX, RADIO, AND SWITCH
+Additional Classes:
+
+* army-checkbox
+* army-radio
+* army-switch
+  ========================================================================== */
+.army-checkbox,
+.army-radio,
+.army-switch
+{
+	color: var(--army-white) !important;
+	font-family: var(--army-font) !important;
+}
+
+.army-checkbox input[type="checkbox"],
+.army-radio input[type="radio"]
+{
+	accent-color: var(--army-gold) !important;
+}
+
+.army-checkbox .bp3-control-indicator,
+.army-checkbox .bp4-control-indicator,
+.army-checkbox .bp5-control-indicator,
+.army-switch .bp3-control-indicator,
+.army-switch .bp4-control-indicator,
+.army-switch .bp5-control-indicator
+{
+	background-color: var(--army-gray-01) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+}
+
+.army-checkbox input:checked ~ .bp3-control-indicator,
+.army-checkbox input:checked ~ .bp4-control-indicator,
+.army-checkbox input:checked ~ .bp5-control-indicator,
+.army-switch input:checked ~ .bp3-control-indicator,
+.army-switch input:checked ~ .bp4-control-indicator,
+.army-switch input:checked ~ .bp5-control-indicator
+{
+	background-color: var(--army-gold) !important;
+	border-color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+19. SLIDER
+Additional Class: army-slider
+========================================================================== */
+.army-slider
+{
+	color: var(--army-white) !important;
+}
+
+.army-slider .bp3-slider-track,
+.army-slider .bp4-slider-track,
+.army-slider .bp5-slider-track
+{
+	background-color: var(--army-gray-01) !important;
+}
+
+.army-slider .bp3-slider-progress,
+.army-slider .bp4-slider-progress,
+.army-slider .bp5-slider-progress,
+.army-slider .bp3-slider-handle,
+.army-slider .bp4-slider-handle,
+.army-slider .bp5-slider-handle
+{
+	background-color: var(--army-gold) !important;
+}
+
+.army-slider .bp3-slider-handle,
+.army-slider .bp4-slider-handle,
+.army-slider .bp5-slider-handle
+{
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+/* ==========================================================================
+20. CALLOUTS
+Additional Classes:
+
+* army-callout
+* army-callout-success
+* army-callout-warning
+* army-callout-error
+  ========================================================================== */
+.army-callout,
+.army-callout-success,
+.army-callout-warning,
+.army-callout-error
+{
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) var(--army-space-lg) !important;
+}
+
+.army-callout
+{
+	border-left: 5px solid var(--army-gold) !important;
+}
+
+.army-callout-success
+{
+	border-left: 5px solid var(--army-highlight-green) !important;
+}
+
+.army-callout-warning
+{
+	border-left: 5px solid var(--army-highlight-orange) !important;
+}
+
+.army-callout-error
+{
+	border-left: 5px solid var(--army-highlight-red) !important;
+}
+
+/* ==========================================================================
+21. TAG / BADGE
+Additional Class: army-tag
+========================================================================== */
+.army-tag,
+.army-tag .bp3-tag,
+.army-tag .bp4-tag,
+.army-tag .bp5-tag
+{
+	background-color: var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-family: var(--army-font-bold) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+22. PROGRESS BAR
+Additional Class: army-progress
+========================================================================== */
+.army-progress,
+.army-progress .bp3-progress-bar,
+.army-progress .bp4-progress-bar,
+.army-progress .bp5-progress-bar
+{
+	background-color: var(--army-gray-01) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.army-progress .bp3-progress-meter,
+.army-progress .bp4-progress-meter,
+.army-progress .bp5-progress-meter
+{
+	background-color: var(--army-gold) !important;
+	border-radius: 0 !important;
+}
+
+/* ==========================================================================
+23. IMAGE
+Additional Class: army-image
+========================================================================== */
+.army-image
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+.army-image img
+{
+	border-radius: 0 !important;
+	display: block !important;
+}
+
+/* ==========================================================================
+24. LINK
+Additional Class: army-link
+========================================================================== */
+.army-link,
+.army-link a
+{
+	color: var(--army-gold) !important;
+	font-weight: 700 !important;
+	text-decoration: underline !important;
+}
+
+.army-link:hover,
+.army-link a:hover
+{
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+25. CODE
+Additional Class: army-code
+========================================================================== */
+.army-code,
+.army-code pre,
+.army-code code
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	color: var(--army-gray-02) !important;
+	font-family: Consolas, "Courier New", monospace !important;
+}
+
+/* ==========================================================================
+26. EMBEDDED CONTENT
+Additional Class: army-embed
+========================================================================== */
+.army-embed
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+27. OVERLAYS: MENUS, POPOVERS, TOOLTIPS
+These are unscoped because Slate may render overlays outside the widget.
+========================================================================== */
+.bp3-popover-content,
+.bp4-popover-content,
+.bp5-popover-content,
+.bp3-menu,
+.bp4-menu,
+.bp5-menu,
+.bp3-tooltip,
+.bp4-tooltip,
+.bp5-tooltip
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	font-family: var(--army-font) !important;
+}
+
+.bp3-menu-item,
+.bp4-menu-item,
+.bp5-menu-item
+{
+	color: var(--army-white) !important;
+}
+
+.bp3-menu-item:hover,
+.bp4-menu-item:hover,
+.bp5-menu-item:hover,
+.bp3-menu-item.bp3-active,
+.bp4-menu-item.bp4-active,
+.bp5-menu-item.bp5-active
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+28. DATE PICKER POPUP
+========================================================================== */
+.bp3-datepicker,
+.bp4-datepicker,
+.bp5-datepicker
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	color: var(--army-white) !important;
+}
+
+.bp3-datepicker *,
+.bp4-datepicker *,
+.bp5-datepicker *
+{
+	color: var(--army-white) !important;
+}
+
+.bp3-datepicker-day-wrapper:hover,
+.bp4-datepicker-day-wrapper:hover,
+.bp5-datepicker-day-wrapper:hover
+{
+	background-color: var(--army-field-01) !important;
+}
+
+.bp3-datepicker-day-wrapper.bp3-selected,
+.bp4-datepicker-day-wrapper.bp4-selected,
+.bp5-datepicker-day-wrapper.bp5-selected
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+29. FOCUS STATES
+========================================================================== */
+.army-button:focus,
+.army-button-secondary:focus,
+.army-button-danger:focus,
+.army-filter:focus-within,
+.army-input:focus-within,
+.army-checkbox:focus-within,
+.army-radio:focus-within,
+.army-switch:focus-within
+{
+	outline: 2px solid var(--army-gold) !important;
+	outline-offset: 2px !important;
+}
+
+/* ==========================================================================
+30. DISABLED STATES
+========================================================================== */
+.army-button:disabled,
+.army-button-secondary:disabled,
+.army-button-danger:disabled,
+.army-filter input:disabled,
+.army-filter button:disabled,
+.army-input input:disabled,
+.army-input textarea:disabled,
+.bp3-disabled,
+.bp4-disabled,
+.bp5-disabled
+{
+	background-color: var(--army-gray-02) !important;
+	border-color: var(--army-field-01) !important;
+	color: var(--army-gray-01) !important;
+	cursor: not-allowed !important;
+	opacity: 1 !important;
+}
