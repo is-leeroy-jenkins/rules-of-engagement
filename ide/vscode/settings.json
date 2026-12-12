@@ -1,0 +1,481 @@
+{
+    "telemetry.telemetryLevel": "off",
+    "workbench.sideBar.location": "right",
+    "dotnetAcquisitionExtension.existingDotnetPath": [
+        {
+            "extensionId": "ms-dotnettools.csharp",
+            "path": "C:\\Users\\teppler\\.dotnet\\dotnet.exe"
+        }
+    ],
+    "security.workspace.trust.untrustedFiles": "open",
+    "dotnetAcquisitionExtension.enableTelemetry": false,
+    "dotnet.enableTelemetry": false,
+    "jupyter.enableExtendedPythonKernelCompletions": true,
+    "python.defaultInterpreterPath": "",
+    "git.openRepositoryInParentFolders": "never",
+
+    // csharp settings
+    "csharp.debug.justMyCode": true,
+    "csharp.debug.enableStepFiltering": true,
+    "csharp.debug.symbolOptions.moduleFilter.mode": "loadAllButExcluded",
+    "csharp.inlayHints.enableInlayHintsForTypes": true,
+
+    // cs-script settings
+    "cs-script.fallback_to_launch_json": false,
+    "cs-script.enable_code_formatting": true,
+    "cs-script.suppress_script_debug_for_workspaces": false,
+    "cs-script.decorate_file_links_in_output": true,
+    // code runner settings
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.defaultLanguage": "csharp",
+    "code-runner.enableAppInsights": false,
+    "code-runner.fileDirectoryAsCwd": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.showExecutionMessage": true,
+    "code-runner.saveAllFilesBeforeRun": false,
+    "code-runner.showRunCommandInEditorContextMenu": true,
+    "code-runner.showRunCommandInExplorerContextMenu": true,
+    "code-runner.saveFileBeforeRun": false,
+    "code-runner.executorMap":
+    {
+
+        "javascript": "node",
+        "java": "cd $dir && javac $fileName && java $fileNameWithoutExt",
+        "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "cpp": "cd $dir && g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "objective-c": "cd $dir && gcc -framework Cocoa $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt",
+        "php": "php",
+        "python": "python -u",
+        "perl": "perl",
+        "perl6": "perl6",
+        "ruby": "ruby",
+        "go": "go run",
+        "lua": "lua",
+        "groovy": "groovy",
+        "powershell": "powershell -ExecutionPolicy ByPass -File",
+        "bat": "cmd /c",
+        "shellscript": "bash",
+        "fsharp": "fsi",
+        "csharp": "scriptcs",
+        "vbscript": "cscript //Nologo",
+        "typescript": "ts-node",
+        "coffeescript": "coffee",
+        "scala": "scala",
+        "swift": "swift",
+        "julia": "julia",
+        "crystal": "crystal",
+        "ocaml": "ocaml",
+        "r": "Rscript",
+        "applescript": "osascript",
+        "clojure": "lein exec",
+        "haxe": "haxe --cwd $dirWithoutTrailingSlash --run $fileNameWithoutExt",
+        "rust": "cd $dir && rustc $fileName && $dir$fileNameWithoutExt",
+        "racket": "racket",
+        "scheme": "csi -script",
+        "ahk": "autohotkey",
+        "autoit": "autoit3",
+        "dart": "dart",
+        "pascal": "cd $dir && fpc $fileName && $dir$fileNameWithoutExt",
+        "d": "cd $dir && dmd $fileName && $dir$fileNameWithoutExt",
+        "haskell": "runhaskell",
+        "nim": "nim compile --verbosity:0 --hints:off --run",
+        "lisp": "sbcl --script",
+        "kit": "kitc --run",
+        "v": "v run",
+        "sass": "sass --style expanded",
+        "scss": "scss --style expanded",
+        "less": "cd $dir && lessc $fileName $fileNameWithoutExt.css",
+    },
+
+    // python data science settings
+    "python.pipenvPath": "C:\\Users\\teppler\\source\\compilers\\py\\python\\Scripts\\pip.exe",
+    "python.venvPath": "C:\\Users\\teppler\\source\\compilers\\py\\python\\Scripts",
+    "python.languageServer": "Default",
+    "python.analysis.inlayHints.callArgumentNames": "all",
+    "python.analysis.inlayHints.functionReturnTypes": true,
+    "pylint.interpreter": [
+        "C:\\Users\\teppler\\source\\compilers\\py\\python\\Scripts\\pylint.exe"
+    ],
+    "python.condaPath": "C:\\Users\\teppler\\miniconda3\\_conda.exe",
+    "C_Cpp.default.compilerPath": "C:\\Users\\teppler\\source\\compilers\\c\\MinGW\\mingw64\\bin\\c++.exe",
+
+    // editor settings
+    "editor.fontFamily": "'Source Code Pro', 'Hack', 'Roboto', monospace",
+    "editor.fontSize": 13,
+    "editor.wordWrapColumn": 100,
+    "editor.minimap.scale": 1,
+    "editor.minimap.renderCharacters": true,
+    "editor.formatOnType": true,
+    "editor.parameterHints.cycle": true,
+    "editor.tabCompletion": "on",
+    "editor.foldingStrategy": "indentation",
+    "editor.semanticHighlighting.enabled": true,
+    "editor.suggestSelection": "first",
+    "editor.autoSurround": "brackets",
+    "editor.hover.delay": 500,
+    "editor.wordWrap": "wordWrapColumn",
+    "editor.defaultFormatter": "vscode.configuration-editing",
+    "editor.minimap.size": "fit",
+
+    // workbench settings
+    "workbench.enableExperiments": false,
+    "workbench.editor.enablePreview": false,
+    "workbench.editor.showIcons": true,
+    "workbench.editor.highlightModifiedTabs": true,
+    "workbench.startupEditor": "none",
+    "workbench.tree.renderIndentGuides": "always",
+    "workbench.view.alwaysShowHeaderActions": true,
+    "workbench.settings.editor": "json",
+    "workbench.commandPalette.history": 100,
+    "workbench.preferredHighContrastColorTheme": "Blackboard",
+
+    // update settings
+    "update.enableWindowsBackgroundUpdates": false,
+    "update.mode": "none",
+    "update.showReleaseNotes": false,
+    "references.preferredLocation": "view",
+
+    // mssql settings
+    "mssql.format.keywordCasing": "uppercase",
+    "mssql.format.placeCommasBeforeNextStatement": true,
+    "mssql.format.placeSelectStatementReferencesOnNewLine": true,
+
+    // sqlite settings
+    "sqlite.sqlite3": "sqlite3",
+    "sqlite.recordsPerPage": 300,
+    "sqlite.databaseExtensions": [
+        "db",
+        "db3",
+        "sdb",
+        "s3db",
+        "sqlite",
+        "sqlite3"
+    ],
+
+
+    // extension settings
+    "extensions.autoCheckUpdates": true,
+    "explorer.confirmDragAndDrop": false,
+    "csv-preview.lineNumbers": "source",
+    "files.autoSave": "afterDelay",
+
+    // workbench customization settings
+    "workbench.colorCustomizations": {
+    "button.background": "#3b3939",
+    "button.foreground": "#ffffff",
+    "button.hoverBackground": "#104ca7",
+    "dropdown.foreground": "#ffffff",
+    "dropdown.border": "#2d79db",
+    "dropdown.listBackground": "#141313",
+    "editor.background": "#050505",
+    "editor.codeLens": true,
+    "editor.selectionBackground": "#302e2e",
+    "editor.selectionForeground": "#ffffff",
+    "editor.foreground": "#e4dede",
+    "editor.foldBackground": "#2b2a2a05",
+    "editor.lineHighlightBackground": "#1a1a1a",
+    "editor.hoverHighlightBackground": "#002e0c80",
+    "editor.fontLigatures": true,
+    "editorGutter.background": "#000000",
+    "editorPane.background": "#444343",
+    "editorBracketMatch.background": "#2c2c01",
+    "editorLineNumber.foreground": "#076b39",
+    "editorLineNumber.activeForeground": "#ffffff",
+    "editorWarning.foreground": "#fbff00",
+    "editorHint.border": "#fbff00",
+    "editorHint.foreground": "#ffffff",
+    "editorHoverWidget.background": "#002e0c",
+    "editorHoverWidget.border": "#009c27",
+    "editorHoverWidget.foreground": "#ffffff",
+    "editorCursor.foreground": "#FF9800",
+    "editorIndentGuide.background1": "#0F0F0F",
+    "editorIndentGuide.activeBackground1": "#262626",
+    "editorRuler.foreground": "#530101",
+    "editorWhitespace.foreground": "#050505",
+    "editorGutter.addedBackground": "#C3E88D",
+    "editorGutter.deletedBackground": "#F07178",
+    "editorGutter.modifiedBackground": "#FFCB6B",
+    "editorSuggestWidget.background": "#1A1A1A",
+    "errorForeground": "#ff0000",
+    "foreground": "#f3f0f0d8",
+    "menu.border": "#2d79db",
+    "menu.foreground": "#d1cacaef",
+    "menu.background": "#202020",
+    "menu.separatorBackground": "#503c01",
+    "menu.selectionForeground": "#ffffff",
+    "menu.selectionBackground": "#503c01",
+    "menubar.selectionBorder": "#ffffff",
+    "menubar.selectionForeground": "#ffffff",
+    "breadcrumb.background": "#313131",
+    "activityBar.activeBorder": "#241700",
+    "contrastBorder": "#012569",
+    "checkbox.background": "#000000",
+    "checkbox.foreground": "#61ff41d8",
+    "checkbox.border": "#1292db",
+    "imagePreview.border": "#2d79db",
+    "panel.border": "#777005",
+    "panel.background": "#0c0c0c",
+    "panelTitle.activeBorder": "#1292db",
+    "panelSectionHeader.border": "#1292db",
+    "panelTitle.activeForeground": "#ffffff",
+    "panelInput.border": "#fac106d8",
+    "panelTitle.inactiveForeground": "#232323",
+    "panelSectionHeader.background": "#777005",
+    "list.hoverBackground": "#104ca7",
+    "list.dropBackground": "#02330e",
+    "list.hoverForeground": "#ffffff",
+    "list.activeSelectionForeground": "#ffffff",
+    "list.activeSelectionBackground": "#141100",
+    "tab.activeBorder": "#FF9800",
+    "tab.activeForeground": "#999999",
+    "tab.activeBackground": "#302001",
+    "tab.inactiveBackground": "#000000",
+    "tab.hoverForeground": "#ffffff",
+    "tab.hoverBackground": "#695f01",
+    "titleBar.border": "#2d79db",
+    "scrollbarSlider.background": "#FF98004B",
+    "terminal.background": "#000000",
+    "notebook.editorBackground": "#0A0A0A",
+    "notebook.cellEditorBackground": "#000000" },
+
+    // editor token color customization settings
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "source.python variable.parameter"
+                ],
+                "settings": {
+                    "foreground": "#1E20FB",
+                    "fontStyle": ""
+                }
+            },
+            {
+                "scope": [
+                    "source.python variable.parameter.function-call"
+                ],
+                "settings": {
+                    "foreground": "#1E20FB",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "source.python variable.language.special.self",
+                    "source.python variable.parameter.function.language.special.self",
+                    "source.python variable.language.special.cls"
+                ],
+                "settings": {
+                    "foreground": "#fd156a",
+                    "fontStyle": "bold italic"
+                }
+            },
+            {
+                "scope": [
+                    "source.python meta.function.decorator",
+                    "source.python entity.name.function.decorator",
+                    "source.python punctuation.definition.decorator"
+                ],
+                "settings": {
+                    "foreground": "#44caff",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "source.python punctuation.parenthesis",
+                    "source.python punctuation.definition.parameters",
+                    "source.python punctuation.definition.arguments"
+                ],
+                "settings": {
+                    "foreground": "#FD001E",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "source.python punctuation.definition.list",
+                    "source.python punctuation.definition.array",
+                    "source.python punctuation.definition.dict",
+                    "source.python punctuation.section.brackets"
+                ],
+                "settings": {
+                    "foreground": "#FDE700",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "source.python punctuation.separator"
+                ],
+                "settings": {
+                    "foreground": "#FFE700",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "source.python punctuation.separator.period",
+                    "source.python punctuation.accessor"
+                ],
+                "settings": {
+                    "foreground": "#FFF004",
+                    "fontStyle": "bold"
+                }
+            }
+        ]
+    },
+
+    // editor semantic token color customization settings
+    "editor.semanticTokenColorCustomizations":{
+            "rules": {
+                "keyword:python": {
+                    "foreground": "#803E01",
+                    "bold": true,
+                    "italic": false
+                },
+                "number:python": {
+                    "foreground": "#25FF02",
+                    "bold": true,
+                    "italic": false
+                },
+                "function.defaultLibrary:python": {
+                    "foreground": "#FF0000",
+                    "bold": false,
+                    "italic": false
+                },
+                "class.defaultLibrary:python": {
+                    "foreground": "#FF8B02",
+                    "bold": false,
+                    "italic": false
+                },
+                "variable.defaultLibrary:python": {
+                    "foreground": "#1E20FB",
+                    "bold": false,
+                    "italic": false
+                },
+                "class:python": {
+                    "foreground": "#FF8B02",
+                    "bold": false,
+                    "italic": false
+                },
+                "type:python": {
+                    "foreground": "#FF8B02",
+                    "bold": false,
+                    "italic": false
+                },
+                "function:python": {
+                    "foreground": "#FF0005",
+                    "bold": false,
+                    "italic": false
+                },
+                "method:python": {
+                    "foreground": "#FF0005",
+                    "bold": false,
+                    "italic": false
+                },
+                "variable:python": {
+                    "foreground": "#1E20FB",
+                    "bold": false,
+                    "italic": false
+                },
+                "property:python": {
+                    "foreground": "#F1F1F1",
+                    "bold": false,
+                    "italic": false
+                },
+                "parameter:python": {
+                    "foreground": "#161afa",
+                    "bold": false,
+                    "italic": false
+                },
+                "selfParameter:python": {
+                    "foreground": "#FC4B8C",
+                    "bold": true,
+                    "italic": true
+                },
+                "clsParameter:python": {
+                    "foreground": "#f71f6e",
+                    "bold": true,
+                    "italic": true
+                },
+                "decorator:python": {
+                    "foreground": "#1EAFE9",
+                    "bold": false,
+                    "italic": true
+                }
+        }
+    },
+
+
+
+    // mssql connection settings
+    "mssql.connections": [
+        {
+            "server": "{{put-server-name-here}}",
+            "database": "{{put-database-name-here}}",
+            "user": "{{put-username-here}}",
+            "password": "",
+            "id": "F5E10FAB-92EB-48E6-A6A5-81270F21A77E",
+            "groupId": "ROOT"
+        }
+    ],
+    "workbench.editorAssociations": {
+        "*.ipynb": "jupyter-notebook"
+    },
+    "notebook.cellToolbarLocation": {
+        "default": "right",
+        "jupyter-notebook": "right"
+    },
+    "jupyter.debugJustMyCode": true,
+    "jupyter.contextualHelp.enabled": true,
+    "jupyter.executionAnalysis.enabled": true,
+    "jupyter.askForKernelRestart": false,
+    "C_Cpp.default.intelliSenseMode": "gcc-x64",
+    "dotnet.codeLens.enableReferencesCodeLens": true,
+    "dotnet.codeLens.enableTestsCodeLens": true,
+
+    // Python
+    "[python]": {
+        "editor.semanticHighlighting.enabled": true,
+        "editor.bracketPairColorization.enabled": false,
+        "editor.fontFamily": "'Source Code Pro', Consolas, monospace",
+        "editor.fontSize": 14,
+        "editor.lineHeight": 1.2,
+        "editor.fontLigatures": true
+    },
+
+    // C#
+    "[csharp]": {
+        "editor.defaultFormatter": "oleg-shilo.cs-script"
+    },
+    "settingsSync.ignoredExtensions": [
+        "google.geminicodeassist"
+    ],
+    "zenMode.showTabs": "single",
+    "notebook.cellToolbarVisibility": "hover",
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "cs-script.engine.cscs": "C:\\Users\\terry\\.dotnet\\tools\\.store\\cs-script.cli\\4.9.3\\cs-script.cli\\4.9.3\\tools\\net9.0\\any\\cscs.dll",
+    "cs-script.engine.syntaxer": "C:\\Users\\terry\\.dotnet\\tools\\.store\\cs-syntaxer\\3.2.4\\cs-syntaxer\\3.2.4\\tools\\net9.0\\any\\syntaxer.dll",
+    "editor.minimap.enabled": false,
+    "git.autofetch": true,
+    "git.enableSmartCommit": true,
+    "notebook.lineNumbers": "on",
+    "mssql.connectionGroups": [
+        {
+            "name": "ROOT",
+            "id": "ROOT"
+        }
+    ],
+    "git.confirmSync": false,
+    "@azure.argTenant": "",
+    "remote.defaultExtensionsIfInstalledLocally": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "GitHub.vscode-pull-request-github"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "workbench.colorTheme": "Blackboard",
+}
