@@ -1,0 +1,1604 @@
+@font-face
+{
+	font-family: "GI";
+	src: url(
+		"/blobster/api/salt/ri.blobster.main.blob.a292f772-1ab9-4cff-9400-0ecc474e875d"
+	) format("opentype");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
+:root
+{
+	--army-black: #141414;
+	--army-gold: #ffcc01;
+	--army-green: #2f372f;
+	--army-white: #ffffff;
+	--army-field-01: #727365;
+	--army-field-02: #bfb8a6;
+	--army-gray-01: #565557;
+	--army-gray-02: #d5d5d7;
+	--army-tan: #f1e4c7;
+	--army-highlight-red: #cf0000;
+	--army-highlight-orange: #f16521;
+	--army-highlight-green: #2daa27;
+	--army-space-xs: 4px;
+	--army-space-sm: 8px;
+	--army-space-md: 12px;
+	--army-space-lg: 16px;
+	--army-space-xl: 24px;
+	--army-border-thin: 1px solid var(--army-field-01);
+	--army-border-gold: 3px solid var(--army-gold);
+	--army-border-gray: 1px solid var(--army-black);
+	--army-font: "GI", Arial, sans-serif;
+	--army-font-bold: "GI-700", Arial, sans-serif;
+}
+
+/* ==========================================================================
+2. APPLICATION CANVAS
+========================================================================== */
+div.canvas-body
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+3. SHARED TYPOGRAPHY
+========================================================================== */
+.army-header,
+.army-panel,
+.army-metric,
+.army-text,
+.army-section-heading,
+.army-filter,
+.army-input,
+.army-button,
+.army-button-secondary,
+.army-button-danger,
+.army-table,
+.army-map,
+.army-chart,
+.army-tabs,
+.army-callout,
+.army-tag,
+.army-progress,
+.army-image,
+.army-link,
+.army-code,
+.army-embed
+{
+	font-family: "GI";
+}
+
+.army-header h1,
+.army-header h2,
+.army-header h3,
+.army-header h4,
+.army-panel h1,
+.army-panel h2,
+.army-panel h3,
+.army-panel h4,
+.army-metric h1,
+.army-metric h2,
+.army-metric h3,
+.army-metric h4,
+.army-section-heading,
+.army-button,
+.army-button-secondary,
+.army-button-danger
+{
+	font-family: "GI";
+	letter-spacing: 0 !important;
+	text-align: left !important;
+}
+
+/* ==========================================================================
+4. HEADER
+Additional Class: army-header
+========================================================================== */
+.army-header
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border-left: 5px solid var(--army-gold) !important;
+	border-bottom: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-lg) var(--army-space-xl) !important;
+}
+
+.army-header h1,
+.army-header h2,
+.army-header h3,
+.army-header h4,
+.army-header strong
+{
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 !important;
+	text-transform: uppercase !important;
+}
+
+.army-header p,
+.army-header span,
+.army-header small
+{
+	font-family: "GI";
+	color: var(--army-gray-02) !important;
+	line-height: 1.35 !important;
+	margin: var(--army-space-xs) 0 0 0 !important;
+}
+
+/* ==========================================================================
+5. GENERIC PANEL
+Additional Class: army-panel
+========================================================================== */
+.army-panel
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-panel,
+.army-panel p,
+.army-panel span,
+.army-panel div
+{
+	color: var(--army-white) !important;
+}
+
+.army-panel h1,
+.army-panel h2,
+.army-panel h3,
+.army-panel h4,
+.army-panel strong
+{
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+}
+
+/* ==========================================================================
+6. METRIC CARD
+Additional Class: army-metric
+========================================================================== */
+.army-metric
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	min-height: 88px !important;
+	padding: var(--army-space-md) var(--army-space-lg) !important;
+}
+
+.army-metric h1,
+.army-metric h2,
+.army-metric h3,
+.army-metric h4,
+.army-metric strong
+{
+	font-family: "GI";
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--army-space-xs) 0 !important;
+}
+
+.army-metric h5,
+.army-metric h6
+{
+	font-family: "GI";
+	color: var(--army-gray-02) !important;
+	font-weight: 750 !important;
+	line-height: 1.1 !important;
+	margin: 0 0 var(--army-space-xs) 0 !important;
+}
+
+.army-metric p,
+.army-metric span,
+.army-metric div
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+	line-height: 1.25 !important;
+}
+
+/* ==========================================================================
+7. TEXT
+Additional Class: army-text
+========================================================================== */
+.army-text
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+	line-height: 1.45 !important;
+}
+
+.army-text h1,
+.army-text h2,
+.army-text h3,
+.army-text h4
+{
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	margin: 0 0 var(--army-space-sm) 0 !important;
+}
+
+.army-text p,
+.army-text li,
+.army-text span
+{
+	color: var(--army-gray-02) !important;
+}
+
+.army-text strong
+{
+	color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+8. SECTION HEADING
+Additional Class: army-section-heading
+========================================================================== */
+.army-section-heading
+{
+	font-family: "GI";
+	background-color: transparent !important;
+	border-bottom: 2px solid var(--army-gold) !important;
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	padding: 0 0 var(--army-space-sm) 0 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+9. FILTERS AND SELECTORS
+Additional Class: army-filter
+========================================================================== */
+.army-filter
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-color: var(--army-black);
+	border-top: 2px solid var(--army-gold) !important;
+	border-left: 0px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-filter label,
+.army-filter .label
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+	font-weight: 700 !important;
+}
+
+.army-filter input,
+.army-filter select,
+.army-filter textarea,
+.army-filter button,
+.army-filter [role="combobox"],
+.army-filter .bp3-input,
+.army-filter .bp4-input,
+.army-filter .bp5-input,
+.army-filter .bp3-button,
+.army-filter .bp4-button,
+.army-filter .bp5-button,
+.army-filter .bp3-popover-target,
+.army-filter .bp4-popover-target,
+.army-filter .bp5-popover-target
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	background-image: none !important;
+	border: 0px solid var(--army-black) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.army-filter .bp3-button-text,
+.army-filter .bp4-button-text,
+.army-filter .bp5-button-text,
+.army-filter .bp3-icon,
+.army-filter .bp4-icon,
+.army-filter .bp5-icon
+{
+	font-family: "GI";
+	color: var(--army-black) !important;
+	fill: var(--army-black) !important;
+}
+
+.army-filter input::placeholder,
+.army-filter textarea::placeholder
+{
+	font-family: "GI";
+	color: var(--army-gray-01) !important;
+	opacity: 1 !important;
+}
+
+.army-filter input:focus,
+.army-filter select:focus,
+.army-filter textarea:focus,
+.army-filter button:focus,
+.army-filter [role="combobox"]:focus
+{
+	font-family: "GI";
+	border-color: var(--army-gold) !important;
+	box-shadow: 0 0 0 2px var(--army-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+10. TEXT INPUTS
+Additional Class: army-input
+========================================================================== */
+.army-input input,
+.army-input textarea,
+.army-input .bp3-input,
+.army-input .bp4-input,
+.army-input .bp5-input
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: 0px solid var(--army-black) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-input input:focus,
+.army-input textarea:focus,
+.army-input .bp3-input:focus,
+.army-input .bp4-input:focus,
+.army-input .bp5-input:focus
+{
+	border-color: var(--army-gold) !important;
+	box-shadow: 0 0 0 2px var(--army-gold) !important;
+	outline: none !important;
+}
+
+/* ==========================================================================
+11. PRIMARY BUTTON
+Additional Class: army-button
+========================================================================== */
+.army-button,
+.army-button button,
+button.army-button
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	background-image: none !important;
+	border: 1px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.army-button:hover,
+.army-button button:hover,
+button.army-button:hover
+{
+	background-color: var(--army-gray-02) !important;
+	border-color: var(--army-white) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+12. SECONDARY BUTTON
+Additional Class: army-button-secondary
+========================================================================== */
+.army-button-secondary,
+.army-button-secondary button,
+button.army-button-secondary
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	background-image: none !important;
+	border: 1px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-gold) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+.army-button-secondary:hover,
+.army-button-secondary button:hover,
+button.army-button-secondary:hover
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+13. DESTRUCTIVE BUTTON
+Additional Class: army-button-danger
+========================================================================== */
+.army-button-danger,
+.army-button-danger button,
+button.army-button-danger
+{
+	font-family: "GI";
+	background-color: var(--army-highlight-red) !important;
+	background-image: none !important;
+	border: 1px solid var(--army-highlight-red) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+14. TABLE
+Additional Class: army-table
+========================================================================== */
+.army-table
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-table table
+{
+	font-family: "GI";
+	border-collapse: collapse !important;
+	width: 100% !important;
+}
+
+.army-table thead,
+.army-table th
+{
+	background-color: var(--army-green) !important;
+	border-bottom: var(--army-border-gold) !important;
+	color: var(--army-white) !important;
+	font-family: "GI";
+	font-weight: 750 !important;
+	text-align: left !important;
+	text-transform: uppercase !important;
+}
+
+.army-table td
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border-bottom: 1px solid var(--army-gray-01) !important;
+	color: var(--army-gray-02) !important;
+}
+
+.army-table tbody tr:nth-child(even) td
+{
+	background-color: var(--army-green) !important;
+}
+
+.army-table tbody tr:hover td
+{
+	background-color: var(--army-field-01) !important;
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+15. MAP
+Additional Class: army-map
+========================================================================== */
+.army-map
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: 0px !important;
+	border-top: var(--army-border-black) !important;
+	border-color: var(--army-black);
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+16. CHART
+Additional Class: army-chart
+========================================================================== */
+.army-chart
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-chart text
+{
+	fill: var(--army-white) !important;
+	font-family: "GI";
+}
+
+.army-chart line,
+.army-chart path.domain
+{
+	stroke: var(--army-field-01) !important;
+}
+
+/* ==========================================================================
+17. TABS
+Additional Class: army-tabs
+========================================================================== */
+.army-tabs
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	color: var(--army-white) !important;
+}
+
+.army-tabs .bp3-tab,
+.army-tabs .bp4-tab,
+.army-tabs .bp5-tab
+{
+	color: var(--army-gray-02) !important;
+	font-weight: 700 !important;
+}
+
+.army-tabs .bp3-tab[aria-selected="true"],
+.army-tabs .bp4-tab[aria-selected="true"],
+.army-tabs .bp5-tab[aria-selected="true"]
+{
+	color: var(--army-gold) !important;
+}
+
+.army-tabs .bp3-tab-indicator-wrapper,
+.army-tabs .bp4-tab-indicator-wrapper,
+.army-tabs .bp5-tab-indicator-wrapper
+{
+	background-color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+18. CHECKBOX, RADIO, AND SWITCH
+Additional Classes:
+
+* army-checkbox
+* army-radio
+* army-switch
+  ========================================================================== */
+.army-checkbox,
+.army-radio,
+.army-switch
+{
+	color: var(--army-white) !important;
+	font-family: "GI";
+}
+
+.army-checkbox input[type="checkbox"],
+.army-radio input[type="radio"]
+{
+	font-family: "GI";
+	accent-color: var(--army-gold) !important;
+}
+
+.army-checkbox .bp3-control-indicator,
+.army-checkbox .bp4-control-indicator,
+.army-checkbox .bp5-control-indicator,
+.army-switch .bp3-control-indicator,
+.army-switch .bp4-control-indicator,
+.army-switch .bp5-control-indicator
+{
+	font-family: "GI";
+	background-color: var(--army-gray-01) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+}
+
+.army-checkbox input:checked ~ .bp3-control-indicator,
+.army-checkbox input:checked ~ .bp4-control-indicator,
+.army-checkbox input:checked ~ .bp5-control-indicator,
+.army-switch input:checked ~ .bp3-control-indicator,
+.army-switch input:checked ~ .bp4-control-indicator,
+.army-switch input:checked ~ .bp5-control-indicator
+{
+	font-family: "GI";
+	background-color: var(--army-gold) !important;
+	border-color: var(--army-gold) !important;
+}
+
+/* ==========================================================================
+19. SLIDER
+Additional Class: army-slider
+========================================================================== */
+.army-slider
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+}
+
+.army-slider .bp3-slider-track,
+.army-slider .bp4-slider-track,
+.army-slider .bp5-slider-track
+{
+	background-color: var(--army-gray-01) !important;
+}
+
+.army-slider .bp3-slider-progress,
+.army-slider .bp4-slider-progress,
+.army-slider .bp5-slider-progress,
+.army-slider .bp3-slider-handle,
+.army-slider .bp4-slider-handle,
+.army-slider .bp5-slider-handle
+{
+	background-color: var(--army-gold) !important;
+}
+
+.army-slider .bp3-slider-handle,
+.army-slider .bp4-slider-handle,
+.army-slider .bp5-slider-handle
+{
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+/* ==========================================================================
+20. CALLOUTS
+Additional Classes:
+
+* army-callout
+* army-callout-success
+* army-callout-warning
+* army-callout-error
+  ========================================================================== */
+.army-callout,
+.army-callout-success,
+.army-callout-warning,
+.army-callout-error
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) var(--army-space-lg) !important;
+}
+
+.army-callout
+{
+	font-family: "GI";
+	border-left: 5px solid var(--army-gold) !important;
+}
+
+.army-callout-success
+{
+	border-left: 5px solid var(--army-highlight-green) !important;
+}
+
+.army-callout-warning
+{
+	border-left: 5px solid var(--army-highlight-orange) !important;
+}
+
+.army-callout-error
+{
+	border-left: 5px solid var(--army-highlight-red) !important;
+}
+
+/* ==========================================================================
+21. TAG / BADGE
+Additional Class: army-tag
+========================================================================== */
+.army-tag,
+.army-tag .bp3-tag,
+.army-tag .bp4-tag,
+.army-tag .bp5-tag
+{
+	font-family: "GI";
+	background-color: var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+	font-weight: 750 !important;
+	text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+22. PROGRESS BAR
+Additional Class: army-progress
+========================================================================== */
+.army-progress,
+.army-progress .bp3-progress-bar,
+.army-progress .bp4-progress-bar,
+.army-progress .bp5-progress-bar
+{
+	font-family: "GI";
+	background-color: var(--army-gray-01) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.army-progress .bp3-progress-meter,
+.army-progress .bp4-progress-meter,
+.army-progress .bp5-progress-meter
+{
+	background-color: var(--army-gold) !important;
+	border-radius: 0 !important;
+}
+
+/* ==========================================================================
+23. IMAGE
+Additional Class: army-image
+========================================================================== */
+.army-image
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+.army-image img
+{
+	border-radius: 0 !important;
+	display: block !important;
+}
+
+/* ==========================================================================
+24. LINK
+Additional Class: army-link
+========================================================================== */
+.army-link,
+.army-link a
+{
+	font-family: "GI";
+	color: var(--army-gold) !important;
+	font-weight: 700 !important;
+	text-decoration: underline !important;
+}
+
+.army-link:hover,
+.army-link a:hover
+{
+	color: var(--army-white) !important;
+}
+
+/* ==========================================================================
+25. CODE
+Additional Class: army-code
+========================================================================== */
+.army-code,
+.army-code pre,
+.army-code code
+{
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	color: var(--army-gray-02) !important;
+	font-family: Consolas, "Courier New", monospace !important;
+}
+
+/* ==========================================================================
+26. EMBEDDED CONTENT
+Additional Class: army-embed
+========================================================================== */
+.army-embed
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	overflow: hidden !important;
+}
+
+/* ==========================================================================
+27. OVERLAYS: MENUS, POPOVERS, TOOLTIPS
+These are unscoped because Slate may render overlays outside the widget.
+========================================================================== */
+.bp3-popover-content,
+.bp4-popover-content,
+.bp5-popover-content,
+.bp3-menu,
+.bp4-menu,
+.bp5-menu,
+.bp3-tooltip,
+.bp4-tooltip,
+.bp5-tooltip
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.bp3-menu-item,
+.bp4-menu-item,
+.bp5-menu-item
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+}
+
+.bp3-menu-item:hover,
+.bp4-menu-item:hover,
+.bp5-menu-item:hover,
+.bp3-menu-item.bp3-active,
+.bp4-menu-item.bp4-active,
+.bp5-menu-item.bp5-active
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+28. DATE PICKER POPUP
+========================================================================== */
+.bp3-datepicker,
+.bp4-datepicker,
+.bp5-datepicker
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-color: var(--army-black);
+	border-radius: 0 !important;
+	color: var(--army-white) !important;
+}
+
+.bp3-datepicker *,
+.bp4-datepicker *,
+.bp5-datepicker *
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	color: var(--army-white) !important;
+}
+
+.bp3-datepicker-day-wrapper:hover,
+.bp4-datepicker-day-wrapper:hover,
+.bp5-datepicker-day-wrapper:hover
+{
+	font-family: "GI";
+	background-color: var(--army-field-01) !important;
+}
+
+.bp3-datepicker-day-wrapper.bp3-selected,
+.bp4-datepicker-day-wrapper.bp4-selected,
+.bp5-datepicker-day-wrapper.bp5-selected
+{
+	font-family: "GI";
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+/* ==========================================================================
+29. FOCUS STATES
+========================================================================== */
+.army-button:focus,
+.army-button-secondary:focus,
+.army-button-danger:focus,
+.army-filter:focus-within,
+.army-input:focus-within,
+.army-checkbox:focus-within,
+.army-radio:focus-within,
+.army-switch:focus-within
+{
+	font-family: "GI";
+	outline: 2px solid var(--army-gold) !important;
+	outline-offset: 2px !important;
+}
+
+/* ==========================================================================
+30. DISABLED STATES
+========================================================================== */
+.army-button:disabled,
+.army-button-secondary:disabled,
+.army-button-danger:disabled,
+.army-filter input:disabled,
+.army-filter button:disabled,
+.army-input input:disabled,
+.army-input textarea:disabled,
+.bp3-disabled,
+.bp4-disabled,
+.bp5-disabled
+{
+	font-family: "GI";
+	background-color: var(--army-gray-02) !important;
+	border-color: var(--army-field-01) !important;
+	color: var(--army-gray-01) !important;
+	cursor: not-allowed !important;
+	opacity: 1 !important;
+}
+
+/* ==========================================================================
+32. CONTAINER WIDGETS
+Documented Slate container widgets:
+Basic, Dialog, Flex, Repeating, Split horizontally, Split vertically, Tabbed
+========================================================================== */
+
+.army-container,
+.army-dialog,
+.army-flex,
+.army-repeating,
+.army-split-horizontal,
+.army-split-vertical,
+.army-tabbed
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	background-image: none !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	overflow: hidden !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-container,
+.army-container div,
+.army-container section,
+.army-container article,
+.army-container p,
+.army-container span,
+.army-container label,
+.army-container li
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+}
+
+.army-container h1,
+.army-container h2,
+.army-container h3,
+.army-container h4,
+.army-container h5,
+.army-container h6
+{
+	color: var(--army-gold) !important;
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	font-weight: 750 !important;
+	line-height: 1.15 !important;
+	margin-top: 0 !important;
+	text-align: left !important;
+}
+
+.army-container-header
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-left: 5px solid var(--army-gold) !important;
+	border-top: var(--army-border-thin) !important;
+	padding: var(--army-space-lg) var(--army-space-xl) !important;
+}
+
+.army-container-metric
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	min-height: 88px !important;
+	padding: var(--army-space-md) var(--army-space-lg) !important;
+}
+
+.army-container-filter
+{
+	font-family: "GI";
+	background-color: #252c25 !important;
+	border-left: 4px solid var(--army-gold) !important;
+	border-top: var(--army-border-thin) !important;
+}
+
+.army-container-map
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	padding: 0 !important;
+}
+
+.army-container-table
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	padding: 0 !important;
+}
+
+.army-container-muted
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border-top-color: var(--army-field-01) !important;
+}
+
+.army-container-flex
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-black) !important;
+}
+
+.army-container-alert
+{
+	font-family: "GI";
+	background-color: #252c25 !important;
+	border-left: 5px solid var(--army-highlight-orange) !important;
+	border-top: var(--army-border-thin) !important;
+}
+
+.army-container-success
+{
+	font-family: "GI";
+	background-color: #252c25 !important;
+	border-left: 5px solid var(--army-highlight-green) !important;
+	border-top: var(--army-border-thin) !important;
+}
+
+.army-dialog
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: 1px solid var(--army-gold) !important;
+	padding: var(--army-space-lg) !important;
+}
+
+.army-dialog .bp3-dialog-header,
+.army-dialog .bp4-dialog-header,
+.army-dialog .bp5-dialog-header
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border-bottom: 2px solid var(--army-gold) !important;
+	color: var(--army-white) !important;
+}
+
+.army-flex,
+.army-split-horizontal,
+.army-split-vertical
+{
+	font-family: "GI";
+	gap: var(--army-space-md) !important;
+}
+
+.army-repeating > *
+{
+	font-family: "GI";
+	border-bottom: 1px solid var(--army-gray-01) !important;
+}
+
+.army-repeating > *:last-child
+{
+	font-family: "GI";
+	border-bottom: 0 !important;
+}
+
+.army-tabbed .bp3-tab-list,
+.army-tabbed .bp4-tab-list,
+.army-tabbed .bp5-tab-list
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border-bottom: 1px solid var(--army-field-01) !important;
+}
+
+
+/* ==========================================================================
+33. COMPLETE CONTROL WIDGET COVERAGE
+Documented Slate controls:
+Button, Checkbox, Dropdown, Input box, Multiselect box, Radio button,
+Segmented control, Slider, Textarea, Toggle
+========================================================================== */
+
+.army-dropdown,
+.army-multiselect,
+.army-textarea,
+.army-segmented,
+.army-toggle
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+}
+
+.army-dropdown,
+.army-multiselect
+{
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-left: 4px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.army-dropdown input,
+.army-dropdown button,
+.army-dropdown [role="combobox"],
+.army-multiselect input,
+.army-multiselect button,
+.army-multiselect [role="combobox"],
+.army-textarea textarea
+{
+	font-family: "GI";
+	background-color: var(--army-white) !important;
+	background-image: none !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-black) !important;
+}
+
+.army-multiselect .bp3-tag,
+.army-multiselect .bp4-tag,
+.army-multiselect .bp5-tag
+{
+	background-color: var(--army-gold) !important;
+	border-radius: 0 !important;
+	color: var(--army-black) !important;
+}
+
+.army-segmented button,
+.army-segmented .bp3-button,
+.army-segmented .bp4-button,
+.army-segmented .bp5-button
+{
+	background-color: var(--army-black) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	color: var(--army-gray-02) !important;
+}
+
+.army-segmented button[aria-pressed="true"],
+.army-segmented .bp3-active,
+.army-segmented .bp4-active,
+.army-segmented .bp5-active
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+.army-toggle .bp3-control-indicator,
+.army-toggle .bp4-control-indicator,
+.army-toggle .bp5-control-indicator
+{
+	background-color: var(--army-gray-01) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+}
+
+.army-toggle input:checked ~ .bp3-control-indicator,
+.army-toggle input:checked ~ .bp4-control-indicator,
+.army-toggle input:checked ~ .bp5-control-indicator
+{
+	background-color: var(--army-gold) !important;
+	border-color: var(--army-gold) !important;
+}
+
+
+/* ==========================================================================
+34. COMPLETE TEXT WIDGET COVERAGE
+Documented Slate text widgets:
+Card, Clickable, HTML, Image, Link, List, Text
+========================================================================== */
+
+.army-html,
+.army-clickable,
+.army-card,
+.army-list
+{
+	font-family: "GI";
+	color: var(--army-white) !important;
+}
+
+.army-card sl-text .cards .card,
+.army-card .cards .card,
+.army-list sl-text .lists .list,
+.army-list .lists .list,
+.army-list .lists .lists
+{
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-left: 4px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	margin-bottom: var(--army-space-sm) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-card sl-text .cards .card:hover,
+.army-card .cards .card:hover,
+.army-list sl-text .lists .list:hover,
+.army-list .lists .list:hover,
+.army-list .lists .lists:hover
+{
+	background-color: var(--army-field-01) !important;
+}
+
+.army-card sl-text .cards .card.selected,
+.army-card .cards .card.selected,
+.army-list sl-text .lists .list.selected,
+.army-list .lists .list.selected,
+.army-list .lists .lists.selected
+{
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+.army-clickable
+{
+	font-family: "GI";
+	cursor: pointer !important;
+	transition: background-color 120ms ease-in-out,
+		border-color 120ms ease-in-out !important;
+}
+
+.army-clickable:hover
+{
+	background-color: var(--army-field-01) !important;
+	border-color: var(--army-gold) !important;
+}
+
+
+/* ==========================================================================
+35. COMPLETE VISUALIZATION WIDGET COVERAGE
+Documented Slate visualizations:
+Graph, Image gallery, Map, Table, Toast, Tree
+========================================================================== */
+
+.army-graph,
+.army-gallery,
+.army-toast,
+.army-tree
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	overflow: hidden !important;
+}
+
+.army-graph text,
+.army-tree text
+{
+	font-family: "GI";
+	fill: var(--army-white) !important;
+}
+
+.army-graph circle,
+.army-graph .node
+{
+	fill: var(--army-green) !important;
+	stroke: var(--army-gold) !important;
+}
+
+.army-graph .edge,
+.army-graph path
+{
+	stroke: var(--army-field-02) !important;
+}
+
+.army-gallery img
+{
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+}
+
+.army-tree .bp3-tree-node-content,
+.army-tree .bp4-tree-node-content,
+.army-tree .bp5-tree-node-content
+{
+	color: var(--army-white) !important;
+}
+
+.army-tree .bp3-tree-node-content:hover,
+.army-tree .bp4-tree-node-content:hover,
+.army-tree .bp5-tree-node-content:hover
+{
+	background-color: var(--army-field-01) !important;
+}
+
+.army-toast,
+.bp3-toast.army-toast,
+.bp4-toast.army-toast,
+.bp5-toast.army-toast
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: 1px solid var(--army-gold) !important;
+	color: var(--army-white) !important;
+}
+
+
+/* ==========================================================================
+36. COMPLETE TIME WIDGET COVERAGE
+Documented Slate time widgets:
+Calendar, Date picker, Date range picker, Timeline
+========================================================================== */
+
+.army-calendar,
+.army-date-picker,
+.army-date-range,
+.army-timeline
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.army-date-picker input,
+.army-date-picker button,
+.army-date-range input,
+.army-date-range button
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	color: var(--army-black) !important;
+}
+
+.army-calendar th,
+.army-calendar .calendar-header
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	color: var(--army-white) !important;
+}
+
+.army-calendar td,
+.army-calendar .calendar-day
+{
+	font-family: "GI";
+	border-color: var(--army-gray-01) !important;
+	color: var(--army-gray-02) !important;
+}
+
+.army-calendar .selected,
+.army-calendar [aria-selected="true"]
+{
+	font-family: "GI";
+	background-color: var(--army-gold) !important;
+	color: var(--army-black) !important;
+}
+
+.army-timeline .timeline-line,
+.army-timeline line
+{
+	stroke: var(--army-field-01) !important;
+}
+
+.army-timeline .timeline-event,
+.army-timeline circle
+{
+	fill: var(--army-gold) !important;
+	stroke: var(--army-black) !important;
+}
+
+
+/* ==========================================================================
+37. COMPLETE PLATFORM WIDGET COVERAGE
+Documented Slate platform widgets:
+Object Card, Resource Selector, Time Series, Action
+
+Resource Selector has no persistent visual element and therefore has no
+page-surface class. Its dialog inherits the global overlay rules.
+========================================================================== */
+
+.army-object-card,
+.army-time-series,
+.army-action
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	padding: var(--army-space-md) !important;
+}
+
+.army-object-card h1,
+.army-object-card h2,
+.army-object-card h3,
+.army-object-card h4,
+.army-action h1,
+.army-action h2,
+.army-action h3,
+.army-action h4
+{
+	color: var(--army-gold) !important;
+	font-family: var(--army-font-bold) !important;
+}
+
+.army-time-series text
+{
+	font-family: "GI";
+	fill: var(--army-white) !important;
+}
+
+.army-time-series line,
+.army-time-series path.domain
+{
+	stroke: var(--army-field-01) !important;
+}
+
+.army-action input,
+.army-action select,
+.army-action textarea
+{
+	font-family: "GI";
+	background-color: var(--army-white) !important;
+	border: 1px solid var(--army-field-01) !important;
+	border-radius: 0 !important;
+	color: var(--army-black) !important;
+}
+
+.army-action button,
+.army-action .bp3-button,
+.army-action .bp4-button,
+.army-action .bp5-button
+{
+	background-color: var(--army-gold) !important;
+	border: 2px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	color: var(--army-black) !important;
+	font-family: var(--army-font-bold) !important;
+}
+
+
+/* ==========================================================================
+38. COMPLETE ADVANCED WIDGET COVERAGE
+Documented Slate advanced widgets:
+Code Sandbox, File Import, Iframe
+
+Code Sandbox and Iframe internal documents require their own internal CSS.
+These rules style only the outer Slate widget frame.
+========================================================================== */
+
+.army-code-sandbox,
+.army-file-import,
+.army-iframe
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: var(--army-border-thin) !important;
+	border-top: var(--army-border-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+	overflow: hidden !important;
+}
+
+.army-file-import input[type="file"]
+{
+	font-family: "GI";
+	color: var(--army-gray-02) !important;
+}
+
+.army-file-import input[type="file"]::file-selector-button
+{
+	font-family: "GI";
+	background-color: var(--army-gold) !important;
+	border: 0 !important;
+	border-radius: 0 !important;
+	color: var(--army-black) !important;
+	padding: var(--army-space-sm) var(--army-space-md) !important;
+}
+
+.army-iframe iframe,
+.army-code-sandbox iframe
+{
+	border: 0 !important;
+	display: block !important;
+	height: 100% !important;
+	width: 100% !important;
+}
+
+
+/* ==========================================================================
+39. GLOBAL OVERLAY COMPLETION
+Dialogs, toasts, and other overlays rendered outside widget wrappers
+========================================================================== */
+
+.bp3-dialog,
+.bp4-dialog,
+.bp5-dialog
+{
+	font-family: "GI";
+	background-color: var(--army-black) !important;
+	border: 1px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+.bp3-toast,
+.bp4-toast,
+.bp5-toast
+{
+	font-family: "GI";
+	background-color: var(--army-green) !important;
+	border: 1px solid var(--army-gold) !important;
+	border-radius: 0 !important;
+	box-shadow: none !important;
+	color: var(--army-white) !important;
+}
+
+
+/* ==========================================================================
+40. EXTENDED FOCUS STATES
+========================================================================== */
+
+.army-dropdown:focus-within,
+.army-multiselect:focus-within,
+.army-textarea:focus-within,
+.army-segmented:focus-within,
+.army-toggle:focus-within,
+.army-container:focus-within,
+.army-date-picker:focus-within,
+.army-date-range:focus-within,
+.army-file-import:focus-within
+{
+	font-family: "GI";
+	outline: 2px solid var(--army-gold) !important;
+	outline-offset: 2px !important;
+}
+
+
+/* ==========================================================================
+41. REDUCED MOTION
+========================================================================== */
+
+@media (prefers-reduced-motion: reduce)
+{
+	.army-button,
+	.army-button-secondary,
+	.army-button-danger,
+	.army-clickable
+	{
+		transition: none !important;
+	}
+}
+
+
+.uap-marker
+{
+	border: 2px solid #1F241C !important;
+	box-shadow: 0 0 0 1px rgba( 255, 255, 255, 0.20 ),
+	0 2px 6px rgba( 0, 0, 0, 0.65 ) !important;
+}
+
